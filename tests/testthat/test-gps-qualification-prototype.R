@@ -4,6 +4,7 @@ gps_qualification_path <- function(...) {
   path
 }
 
+source(gps_qualification_path("R", "quality", "gps_measurement_foundation.R"))
 source(gps_qualification_path("R", "quality", "profile_activity_track_integrity.R"))
 source(gps_qualification_path("R", "quality", "profile_geographic_calibration_evidence.R"))
 source(gps_qualification_path("R", "quality", "gps_qualification_prototype.R"))

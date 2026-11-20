@@ -1,0 +1,50 @@
+# GPS measurement foundation
+
+Version: `gps-measurement-foundation-v1`
+Status: G3B.3A owner accepted and closed 20 November 2026
+
+`R/quality/gps_measurement_foundation.R` is the reusable, pure measurement
+contract. It consumes one activity in source order and returns aligned
+observation and consecutive-segment tables. It performs no database access,
+sorting, interpolation, repair, diagnosis or qualification.
+
+## Semantics
+
+- Inputs retain exact row order. `source_row`, `source_row_from`, original
+  `sample_index` and activity identity retain evidence traceability.
+- Coordinates are latitude/longitude in degrees. Syntax is valid only for
+  finite latitude in [-90, 90] and longitude in [-180, 180]. Valid syntax says
+  nothing about positional credibility.
+- Geographic distance is Haversine great-circle distance in metres using the
+  IUGG mean Earth radius. Antimeridian pairs follow the short periodic arc.
+- Elapsed time is the signed difference in recorded seconds. Positive, zero,
+  decreasing and missing/non-finite states remain distinct. Gaps are measured;
+  they are not interpreted as continuous movement.
+- Exact coordinate repetition is factual. A repeated coordinate with advancing
+  recorded time is described as a stationary recorded position; identical
+  timestamps do not establish a measured duration.
+- Implied geographic speed is metres per second and exists only for valid
+  displacement and strictly positive elapsed time. Zero-duration displacement
+  is undefined, not infinite or zero.
+- Initial bearing is clockwise degrees from north. Coincident positions have no
+  direction. Bearing change is the shortest circular difference in [0, 180]
+  and is unavailable where either adjacent bearing is unavailable.
+- Reported-distance increment is the signed difference in the source cumulative
+  distance stream. It is not an independent truth reference.
+- Signed discrepancy is geographic minus reported distance in metres. Absolute
+  discrepancy is its magnitude. Relative discrepancy uses the greater absolute
+  component as denominator; when both are effectively zero (<= 1e-9 m), it is
+  exactly zero.
+- Arithmetic cumulative signed discrepancy follows source order. At the first
+  missing/non-finite segment it and every later cumulative value are unknown;
+  the implementation never bridges missing evidence.
+- Missing, invalid, undefined and zero values are never silently exchanged.
+  Activity start and termination are explicit observation flags.
+
+Numerical comparisons in verification use a tolerance of `1e-8` in the stated
+unit. This is a reproducibility tolerance, not a GPS diagnostic threshold.
+Cumulative excursions, resets, rolling context, plausibility thresholds and
+qualification remain outside this contract.
+
+Compatibility wrappers retain the established profiler and geographic
+calibration APIs. Their public legacy segment schema is unchanged.

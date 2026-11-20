@@ -4,6 +4,7 @@ extreme_evidence_path <- function(...) {
   path
 }
 
+source(extreme_evidence_path("R", "quality", "gps_measurement_foundation.R"))
 source(extreme_evidence_path("R", "quality", "profile_activity_track_integrity.R"))
 source(extreme_evidence_path("R", "quality", "fetch_gps_investigation_evidence.R"))
 source(extreme_evidence_path("R", "quality", "extract_duplicate_timestamp_evidence.R"))

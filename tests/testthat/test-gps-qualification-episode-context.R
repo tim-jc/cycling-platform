@@ -4,6 +4,7 @@ episode_test_path <- function(...) {
   path
 }
 
+source(episode_test_path("R", "quality", "gps_measurement_foundation.R"))
 source(episode_test_path("R", "quality", "profile_activity_track_integrity.R"))
 source(episode_test_path("R", "quality", "profile_geographic_calibration_evidence.R"))
 source(episode_test_path("R", "quality", "fetch_gps_investigation_evidence.R"))

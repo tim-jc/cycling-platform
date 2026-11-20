@@ -556,6 +556,14 @@ versioning, reproducibility and invalidation requirements without selecting a
 physical schema, threshold or production policy. G3B.2B was owner-accepted and
 closed on 20 November 2026; that acceptance does not authorise G3B.3A.
 
+G3B.3A measurement consolidation was subsequently commissioned, implemented,
+owner-accepted and closed on 20 November 2026. Its pure measurement contract and explicit semantics are
+documented in [GPS measurement foundation](gps_measurement_foundation.md), with
+the pre-implementation inventory in
+[GPS measurement capability inventory](gps_measurement_capability_inventory.md).
+The owner explicitly accepted undefined bearing for coincident positions. No
+diagnostic work in G3B.3B has commenced.
+
 The owner-approved research direction divides G3B.3 into seven independently
 commissioned and accepted increments: measurement consolidation, independent
 diagnostics, cumulative discrepancy research, multi-scale contextual analysis,

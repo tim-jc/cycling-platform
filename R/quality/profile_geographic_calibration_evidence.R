@@ -7,25 +7,13 @@ geographic_initial_bearing_degrees <- function(
   latitude_to,
   longitude_to
 ) {
-  valid <- track_coordinate_is_valid(latitude_from, longitude_from) &
-    track_coordinate_is_valid(latitude_to, longitude_to)
-  result <- rep(NA_real_, length(latitude_from))
-  if (!any(valid)) return(result)
-
-  radians <- pi / 180
-  latitude_from_radians <- latitude_from[valid] * radians
-  latitude_to_radians <- latitude_to[valid] * radians
-  longitude_delta <- (longitude_to[valid] - longitude_from[valid]) * radians
-  y <- sin(longitude_delta) * cos(latitude_to_radians)
-  x <- cos(latitude_from_radians) * sin(latitude_to_radians) -
-    sin(latitude_from_radians) * cos(latitude_to_radians) * cos(longitude_delta)
-  result[valid] <- (atan2(y, x) / radians + 360) %% 360
-  result
+  gps_measure_initial_bearing_degrees(
+    latitude_from, longitude_from, latitude_to, longitude_to
+  )
 }
 
 geographic_absolute_bearing_change_degrees <- function(inbound, outbound) {
-  change <- abs(outbound - inbound) %% 360
-  pmin(change, 360 - change)
+  gps_measure_absolute_bearing_change_degrees(inbound, outbound)
 }
 
 repeated_coordinate_run_evidence <- function(samples) {

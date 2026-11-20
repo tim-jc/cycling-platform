@@ -9,6 +9,7 @@ if (length(arguments) != 3L) {
 }
 
 repository_root <- normalizePath(getwd(), winslash = "/", mustWork = TRUE)
+source(file.path(repository_root, "R", "quality", "gps_measurement_foundation.R"))
 source(file.path(repository_root, "R", "quality", "profile_activity_track_integrity.R"))
 source(file.path(repository_root, "R", "quality", "profile_geographic_calibration_evidence.R"))
 source(file.path(repository_root, "R", "quality", "gps_qualification_prototype.R"))

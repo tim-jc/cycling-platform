@@ -4,6 +4,7 @@ geographic_evidence_path <- function(...) {
   path
 }
 
+source(geographic_evidence_path("R", "quality", "gps_measurement_foundation.R"))
 source(geographic_evidence_path("R", "quality", "profile_activity_track_integrity.R"))
 source(geographic_evidence_path("R", "quality", "calibrate_activity_track_integrity.R"))
 source(geographic_evidence_path("R", "quality", "profile_geographic_calibration_evidence.R"))

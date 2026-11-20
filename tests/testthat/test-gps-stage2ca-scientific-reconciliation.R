@@ -4,6 +4,7 @@ stage2ca_test_path <- function(...) {
   path
 }
 
+source(stage2ca_test_path("R", "quality", "gps_measurement_foundation.R"))
 source(stage2ca_test_path("R", "quality", "extract_gps_episode_context.R"))
 source(stage2ca_test_path("R", "quality", "reconcile_gps_stage2ca_scientific_evidence.R"))
 

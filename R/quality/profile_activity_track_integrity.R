@@ -11,27 +11,13 @@ haversine_distance_metres <- function(
   latitude_to,
   longitude_to
 ) {
-  earth_radius_metres <- 6371008.8
-  to_radians <- pi / 180
-
-  latitude_from_radians <- latitude_from * to_radians
-  latitude_to_radians <- latitude_to * to_radians
-  latitude_delta <- (latitude_to - latitude_from) * to_radians
-  longitude_delta <- (longitude_to - longitude_from) * to_radians
-
-  haversine <- sin(latitude_delta / 2)^2 +
-    cos(latitude_from_radians) * cos(latitude_to_radians) *
-      sin(longitude_delta / 2)^2
-
-  # Floating-point rounding can otherwise put values just outside [0, 1].
-  haversine <- pmin(1, pmax(0, haversine))
-  2 * earth_radius_metres * atan2(sqrt(haversine), sqrt(1 - haversine))
+  gps_measure_haversine_metres(
+    latitude_from, longitude_from, latitude_to, longitude_to
+  )
 }
 
 track_coordinate_is_valid <- function(latitude, longitude) {
-  is.finite(latitude) & is.finite(longitude) &
-    latitude >= -90 & latitude <= 90 &
-    longitude >= -180 & longitude <= 180
+  gps_measure_coordinate_valid(latitude, longitude)
 }
 
 track_metric_distribution <- function(values) {
@@ -259,53 +245,16 @@ profile_activity_track_integrity <- function(
 
   segment_count <- max(0L, nrow(samples) - 1L)
   if (segment_count > 0L) {
-    from <- seq_len(segment_count)
-    to <- from + 1L
-    valid_endpoints <- valid_coordinates[from] & valid_coordinates[to]
-    displacement <- rep(NA_real_, segment_count)
-    displacement[valid_endpoints] <- haversine_distance_metres(
-      samples$latitude[from][valid_endpoints],
-      samples$longitude[from][valid_endpoints],
-      samples$latitude[to][valid_endpoints],
-      samples$longitude[to][valid_endpoints]
-    )
-    elapsed_delta <- samples$time_seconds[to] - samples$time_seconds[from]
-    distance_delta <- samples$distance_metres[to] - samples$distance_metres[from]
-    implied_speed <- rep(NA_real_, segment_count)
-    speed_eligible <- is.finite(displacement) & is.finite(elapsed_delta) & elapsed_delta > 0
-    implied_speed[speed_eligible] <- displacement[speed_eligible] / elapsed_delta[speed_eligible]
-
-    discrepancy_eligible <- is.finite(displacement) & is.finite(distance_delta)
-    signed_distance_difference <- rep(NA_real_, segment_count)
-    signed_distance_difference[discrepancy_eligible] <-
-      displacement[discrepancy_eligible] - distance_delta[discrepancy_eligible]
-    absolute_distance_difference <- abs(signed_distance_difference)
-    relative_distance_discrepancy <- rep(NA_real_, segment_count)
-    discrepancy_denominator <- pmax(abs(displacement), abs(distance_delta))
-    both_effectively_zero <- discrepancy_eligible & discrepancy_denominator <= 1e-9
-    relative_distance_discrepancy[both_effectively_zero] <- 0
-    relative_eligible <- discrepancy_eligible & !both_effectively_zero
-    relative_distance_discrepancy[relative_eligible] <-
-      absolute_distance_difference[relative_eligible] /
-        discrepancy_denominator[relative_eligible]
-
-    segments <- data.frame(
-      activity_id = rep(activity_id, segment_count),
-      from_sample_index = as.integer(samples$sample_index[from]),
-      to_sample_index = as.integer(samples$sample_index[to]),
-      from_latitude = as.numeric(samples$latitude[from]),
-      from_longitude = as.numeric(samples$longitude[from]),
-      to_latitude = as.numeric(samples$latitude[to]),
-      to_longitude = as.numeric(samples$longitude[to]),
-      elapsed_time_difference_seconds = as.numeric(elapsed_delta),
-      geographic_displacement_metres = displacement,
-      implied_geographic_speed_metres_per_second = implied_speed,
-      device_distance_difference_metres = as.numeric(distance_delta),
-      gps_device_distance_signed_difference_metres = signed_distance_difference,
-      gps_device_distance_absolute_difference_metres = absolute_distance_difference,
-      gps_device_distance_relative_discrepancy = relative_distance_discrepancy,
-      stringsAsFactors = FALSE
-    )
+    measured <- measure_gps_track(samples)$segments
+    legacy_columns <- setdiff(names(empty_track_diagnostics()), "diagnostic_type")
+    segments <- measured[, legacy_columns, drop = FALSE]
+    elapsed_delta <- segments$elapsed_time_difference_seconds
+    distance_delta <- segments$device_distance_difference_metres
+    displacement <- segments$geographic_displacement_metres
+    implied_speed <- segments$implied_geographic_speed_metres_per_second
+    signed_distance_difference <- segments$gps_device_distance_signed_difference_metres
+    absolute_distance_difference <- segments$gps_device_distance_absolute_difference_metres
+    relative_distance_discrepancy <- segments$gps_device_distance_relative_discrepancy
   } else {
     elapsed_delta <- distance_delta <- displacement <- implied_speed <- numeric()
     signed_distance_difference <- absolute_distance_difference <-

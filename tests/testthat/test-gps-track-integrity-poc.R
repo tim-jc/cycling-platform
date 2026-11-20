@@ -4,6 +4,7 @@ track_integrity_path <- function(...) {
   path
 }
 
+source(track_integrity_path("R", "quality", "gps_measurement_foundation.R"))
 source(track_integrity_path(
   "R", "quality", "profile_activity_track_integrity.R"
 ))

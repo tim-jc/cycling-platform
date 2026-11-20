@@ -4,6 +4,7 @@ governed_window_path <- function(...) {
   path
 }
 
+source(governed_window_path("R", "quality", "gps_measurement_foundation.R"))
 source(governed_window_path("R", "quality", "profile_activity_track_integrity.R"))
 source(governed_window_path("R", "quality", "profile_geographic_calibration_evidence.R"))
 source(governed_window_path("R", "quality", "fetch_gps_investigation_evidence.R"))

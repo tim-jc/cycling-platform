@@ -153,18 +153,7 @@ validate_gps_stage2c_request_registry <- function(requests, activity_manifest) {
 }
 
 gps_strict_cumulative <- function(values) {
-  result <- rep(NA_real_, length(values))
-  if (!length(values)) return(result)
-  total <- 0
-  complete <- TRUE
-  for (index in seq_along(values)) {
-    if (!is.finite(values[[index]])) complete <- FALSE
-    if (complete) {
-      total <- total + values[[index]]
-      result[[index]] <- total
-    }
-  }
-  result
+  gps_measure_strict_cumulative(values)
 }
 
 gps_stage2c_descriptive_tables <- function(governed) {

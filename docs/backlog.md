@@ -318,10 +318,13 @@ Near term:
   retain Slice 4B notification delivery as deferred work
 * repair the pre-existing legacy test bootstrap/isolation failures without
   obscuring new regressions
+* separately repair the mutable Explorer checkout pin tests; the current
+  working Explorer revision causes two known geographic-foundation fixture
+  failures and must not be confused with Platform calculation regressions
 * G3B.2B scientific diagnostic methodology was owner-accepted and closed on
-  20 November 2026; the owner-approved G3B.3 direction is split into separately gated
-  increments G3B.3A-G3B.3G, beginning with measurement consolidation, but no
-  increment is commenced; evidence partitioning must preserve independent
+  20 November 2026; G3B.3A measurement consolidation was owner-accepted and
+  closed on 20 November 2026, with G3B.3B-G3B.3G remaining uncommenced; evidence
+  partitioning must preserve independent
   diagnostic and later qualification-policy evaluation before holdout exposure
 
 * expand automated tests where they reduce regression risk
