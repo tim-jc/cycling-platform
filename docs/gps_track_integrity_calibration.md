@@ -557,12 +557,22 @@ physical schema, threshold or production policy. G3B.2B was owner-accepted and
 closed on 20 November 2026; that acceptance does not authorise G3B.3A.
 
 G3B.3A measurement consolidation was subsequently commissioned, implemented,
-owner-accepted and closed on 20 November 2026. Its pure measurement contract and explicit semantics are
+owner-accepted and closed on 20 November 2026. Its pure measurement contract and
+explicit semantics are
 documented in [GPS measurement foundation](gps_measurement_foundation.md), with
 the pre-implementation inventory in
 [GPS measurement capability inventory](gps_measurement_capability_inventory.md).
-The owner explicitly accepted undefined bearing for coincident positions. No
-diagnostic work in G3B.3B has commenced.
+The owner explicitly accepted undefined bearing for coincident positions.
+
+G3B.3B independent diagnostic research was commissioned on 22 November 2026.
+Five versioned families now describe spatiotemporal, repetition, implied-movement,
+directional-sequence and local distance-consistency evidence using the accepted
+G3B.3A measurements. Their evidence states are not qualification outcomes and
+their explicit parameter grid is exploratory. Sixteen calibration windows were
+evaluated without inspecting the holdout. The implementation and external
+research package were owner-accepted and G3B.3B was closed on 22 November 2026.
+No diagnostic threshold, qualification rule or operational classification was
+approved. G3B.3C has not commenced.
 
 The owner-approved research direction divides G3B.3 into seven independently
 commissioned and accepted increments: measurement consolidation, independent

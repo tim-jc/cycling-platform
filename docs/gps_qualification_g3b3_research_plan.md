@@ -1,6 +1,6 @@
 # G3B.3 candidate diagnostic research plan
 
-Status: owner-approved research direction; G3B.3 not commenced
+Status: owner-approved research direction; G3B.3A and G3B.3B accepted
 
 ## Research governance
 
@@ -28,6 +28,8 @@ score. Detection performance and boundary performance are evaluated separately.
 
 ## G3B.3A — Measurement consolidation
 
+**Milestone status.** Owner-accepted and closed on 20 November 2026.
+
 **Objective.** Inventory and assess existing Platform measurement capabilities
 before adding code. Consolidate, reuse and verify existing time, coordinate,
 distance, speed, bearing, repetition, bridge and contextual measurements. Add a
@@ -47,6 +49,9 @@ replaced; no diagnostic or classification output is introduced.
 proposed additions before G3B.3B.
 
 ## G3B.3B — Independent diagnostics
+
+**Milestone status.** Owner-accepted and closed on 22 November 2026. G3B.3C has
+not commenced.
 
 **Objective.** Develop temporal, repetition, implied-movement, bearing and
 distance-consistency diagnostics independently using the common evaluation

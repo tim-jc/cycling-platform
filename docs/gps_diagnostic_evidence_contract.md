@@ -1,0 +1,63 @@
+# GPS diagnostic evidence contract
+
+Version: `gps-diagnostic-evidence-v1`
+
+Status: G3B.3B research contract awaiting owner acceptance
+
+This contract represents inspectable diagnostic evidence. It does not represent
+positional credibility, qualification, a composite score or production policy.
+All measurements come from the accepted G3B.3A foundation.
+
+## Grain and identity
+
+Each row identifies a versioned diagnostic and one activity-level, segment-level
+or sequence-level evaluation. Segment rows retain original `from_sample_index`
+and `to_sample_index`. Sequence rows retain inclusive start and end sample
+references. Canonical activity identity is preserved as character data so large
+identifiers are not rounded.
+
+The contract records:
+
+- contract, diagnostic and research versions;
+- diagnostic family, name and grain;
+- activity and original observation/segment references;
+- conceptual evidence state and applicability reason;
+- measured characteristics used by the diagnostic;
+- interpretation, missing evidence and contradictory evidence;
+- every exploratory parameter value; and
+- known scientific limitations.
+
+## Evidence states
+
+| State | Meaning |
+|---|---|
+| `POTENTIALLY_ADVERSE` | The recorded characteristic provides adverse evidence about the stated measurement or connecting geometry. It is not an endpoint attribution or qualification. |
+| `LEGITIMATE_BEHAVIOUR_CONSISTENT` | The evidence is consistent with a legitimate explanation at the stated exploratory settings. It does not establish positional accuracy. |
+| `CONTRADICTORY_OR_AMBIGUOUS` | Multiple materially different explanations remain compatible with the evidence, or diagnostics conflict. |
+| `UNINFORMATIVE` | Required evidence is missing, undefined, below a declared descriptive scale, or absent. It is not reassurance. |
+
+No state maps to `ACCEPTED`, `UNCERTAIN`, `REJECTED` or `UNREVIEWED`.
+Consumers must retain each diagnostic independently and must not collapse rows
+into a score.
+
+## Families
+
+- **A — spatiotemporal discontinuity:** segment elapsed time, displacement and
+  implied speed remain visible together. Long gaps never assert a path or mode.
+- **B — coordinate repetition:** exact runs retain timestamp, reported-distance
+  and following-movement context; the recording mechanism remains unknown.
+- **C — speed and movement plausibility:** segment speed and adjacent change can
+  provide adverse connecting-geometry evidence; plausible values are weak.
+- **D — directional sequence:** three-segment patterns retain movement scale,
+  paired changes and directional return. Legitimate road geometry remains an
+  explicit counterexample.
+- **E — distance consistency:** local geographic/reported disagreement is
+  recorded without choosing either measurement as truth.
+
+The reference parameter set used for the calibration comparison is an
+inspectable research setting, not a validated default. Alternate settings are
+reported separately. Calculation tolerances remain distinct from these
+exploratory references.
+
+No database schema, persistence contract or production interface is established
+by G3B.3B.

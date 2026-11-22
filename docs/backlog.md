@@ -323,7 +323,8 @@ Near term:
   failures and must not be confused with Platform calculation regressions
 * G3B.2B scientific diagnostic methodology was owner-accepted and closed on
   20 November 2026; G3B.3A measurement consolidation was owner-accepted and
-  closed on 20 November 2026, with G3B.3B-G3B.3G remaining uncommenced; evidence
+  closed on 20 November 2026; G3B.3B independent diagnostics were owner-accepted
+  and closed on 22 November 2026, while G3B.3C-G3B.3G remain uncommenced; evidence
   partitioning must preserve independent
   diagnostic and later qualification-policy evaluation before holdout exposure
 
