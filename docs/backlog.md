@@ -327,6 +327,11 @@ Near term:
   and closed on 22 November 2026, while G3B.3C-G3B.3G remain uncommenced; evidence
   partitioning must preserve independent
   diagnostic and later qualification-policy evaluation before holdout exposure
+* require G3B.3C cumulative-discrepancy research to retain representation
+  provenance: Kingston activity `15562928333` demonstrates that Strava can
+  supply coordinates and redistribute distance across missing FIT position
+  evidence, materially reshaping an excursion and its arithmetic cancellation;
+  the exact upstream algorithm and prevalence across activities remain unknown
 
 * expand automated tests where they reduce regression risk
 * add raw data quality checks comparing promoted columns to source payloads

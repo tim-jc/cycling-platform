@@ -2,7 +2,7 @@
 
 Version: `gps-diagnostic-evidence-v1`
 
-Status: G3B.3B research contract awaiting owner acceptance
+Status: G3B.3B research contract owner accepted 22 November 2026
 
 This contract represents inspectable diagnostic evidence. It does not represent
 positional credibility, qualification, a composite score or production policy.
@@ -61,3 +61,17 @@ exploratory references.
 
 No database schema, persistence contract or production interface is established
 by G3B.3B.
+
+## Representation provenance
+
+Diagnostic evidence describes the supplied representation, not an unobserved
+original recording. `measured_characteristics` and research lineage must retain
+whether evidence came from FIT, Strava Raw, canonical Silver or another declared
+representation. A value supplied by upstream reconstruction must not be called a
+directly recorded device observation.
+
+The Kingston FIT provenance investigation found that the accepted Strava
+Raw/Silver discrepancy excursion is not present in the same form in the original
+FIT. This preserves rather than invalidates the G3B.3B finding: it remains a
+valid diagnostic description of Strava Raw/Silver. The finding constrains future
+causal interpretation and cumulative-discrepancy research.

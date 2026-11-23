@@ -574,6 +574,35 @@ research package were owner-accepted and G3B.3B was closed on 22 November 2026.
 No diagnostic threshold, qualification rule or operational classification was
 approved. G3B.3C has not commenced.
 
+## Kingston FIT provenance investigation
+
+The 23 November 2026 read-only provenance investigation compared the archived
+Garmin FIT recording for activity `15562928333` with 42 previously extracted,
+immutable Strava Raw/Silver correspondence rows. The canonical evidence package
+is external and versioned:
+
+`~/Documents/Cycling/audits/garmin-fit-strava-provenance-v1-15562928333-2026-11-23/`
+
+The FIT and Strava activity correspond with very high confidence through exact
+start time, Edge 830 device provenance, 52,681-record/sample count and separated
+timestamp/geographic matches. The FIT has no Strava activity identifier.
+
+FIT records 1460-1470 contain no geographic coordinates and retain constant
+cumulative distance. Strava supplies coordinates and increasing cumulative
+distance through the interval. Consequently, the accepted Strava Raw/Silver
+`-44.457 m` excursion and subsequent `+45.942 m` change do not occur in the same
+form in FIT. FIT segment 1471-1472 is `10.581 m` geographic versus `10.57 m`
+reported distance; the Strava representation is `56.542 m` versus `10.6 m`.
+Routine matched coordinates differ only at the observed six-decimal
+representation scale, and Raw agrees with Silver in all inspected evidence.
+
+These are representation facts, not a finding that either reported-distance
+source is ground truth. The exact Strava processing algorithm is unknown,
+arithmetic cancellation does not prove recovery, only 42 correspondence rows
+were inspected, and live full-stream MariaDB comparison was unavailable. The
+original FIT archive is not available for every activity. Existing accepted
+measurement results remain valid for the representation they measured.
+
 The owner-approved research direction divides G3B.3 into seven independently
 commissioned and accepted increments: measurement consolidation, independent
 diagnostics, cumulative discrepancy research, multi-scale contextual analysis,

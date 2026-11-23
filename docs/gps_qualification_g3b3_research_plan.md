@@ -75,6 +75,15 @@ candidate retained for subsequent research.
 approaches as three independent candidates. Measure accumulation, peak, rate,
 duration, persistence and reconciliation without choosing a production method.
 
+**Provenance prerequisite.** The Kingston FIT investigation demonstrated that
+upstream representation processing can create or materially reshape cumulative
+geographic-versus-reported discrepancy. G3B.3C must preserve representation
+lineage, distinguish missing original FIT coordinates from Strava-supplied
+coordinates, and must not interpret arithmetic cancellation as positional
+recovery. FIT-native and Strava-derived trajectories are separate research
+representations where both exist. This is a design constraint, not authority to
+commence G3B.3C.
+
 **Deliverables.** Three independently reproducible implementations or research
 prototypes; shared case/evaluation harness; parameter-sensitivity results;
 interactive owner-review material for Kingston, clean movement, isolated credible

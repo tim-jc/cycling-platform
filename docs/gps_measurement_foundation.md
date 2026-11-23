@@ -48,3 +48,19 @@ qualification remain outside this contract.
 
 Compatibility wrappers retain the established profiler and geographic
 calibration APIs. Their public legacy segment schema is unchanged.
+
+## Representation and provenance boundary
+
+The foundation measures the representation supplied to it. A coordinate or
+reported-distance value in Strava Raw or canonical Silver is not thereby proven
+to be an original device-recorded value. The Kingston FIT provenance research
+for activity `15562928333` demonstrated that Strava can supply coordinates and
+redistribute cumulative distance where the corresponding FIT records contain
+missing coordinates and stagnant distance. This does not change any accepted
+measurement value: those values remain correct for the representation measured.
+
+Future comparisons, especially cumulative-discrepancy research, must retain the
+source representation and distinguish missing original evidence from values
+supplied by later processing. Neither FIT nor Strava reported distance is a
+geographic ground truth. See the dedicated
+[Kingston FIT provenance closure](reviews/gps-fit-provenance-kingston-001.md).
