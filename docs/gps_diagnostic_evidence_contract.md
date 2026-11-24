@@ -75,3 +75,13 @@ Raw/Silver discrepancy excursion is not present in the same form in the original
 FIT. This preserves rather than invalidates the G3B.3B finding: it remains a
 valid diagnostic description of Strava Raw/Silver. The finding constrains future
 causal interpretation and cumulative-discrepancy research.
+
+The accepted cross-activity study requires two independently inspectable
+dimensions in future research evidence: representation provenance (retained
+original position, supplied downstream, missing original position or unknown)
+and positional credibility. These are conceptual research distinctions, not
+authorised database fields or enumerations. Cannon Street shows inaccurate but
+retained FIT positions; the ordinary control shows a FIT-native numerical
+inconsistency during credible movement; and the car-park case shows geographic
+recovery while accumulated discrepancy persists. Diagnostic evidence must not
+infer one dimension from the other.

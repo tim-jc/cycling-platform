@@ -332,6 +332,18 @@ Near term:
   supply coordinates and redistribute distance across missing FIT position
   evidence, materially reshaping an excursion and its arithmetic cancellation;
   the exact upstream algorithm and prevalence across activities remain unknown
+* retain the accepted 24 November 2026 cross-activity FIT provenance cases as
+  G3B.3C examples and counterexamples: Cannon Street preserves FIT-native
+  displacement with ordinary measurements, the underground car-park discrepancy
+  persists through geographic recovery, and the ordinary-control discrepancy is
+  FIT-native; the agreed research question concerns temporal structure rather
+  than treating cumulative discrepancy as GPS error
+* consider a future read-only logical integration of the original FIT archive at
+  `~/Documents/Cycling/Rides Archive/<Ride Year>/`: inventory files and hashes,
+  retain recording/device metadata, map recordings to canonical activity
+  identities with explicit confidence and lineage, and support bounded research
+  access; this is nonblocking for G3B.3C and does not authorise production FIT
+  ingestion, schema changes, archive relocation or a physical migration
 
 * expand automated tests where they reduce regression risk
 * add raw data quality checks comparing promoted columns to source payloads

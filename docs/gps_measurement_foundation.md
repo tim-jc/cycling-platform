@@ -64,3 +64,13 @@ source representation and distinguish missing original evidence from values
 supplied by later processing. Neither FIT nor Strava reported distance is a
 geographic ground truth. See the dedicated
 [Kingston FIT provenance closure](reviews/gps-fit-provenance-kingston-001.md).
+
+The accepted cross-activity provenance study adds three counterexamples without
+changing these semantics. Cannon Street preserves a geographically displaced
+trace from FIT with numerically ordinary local measurements; the underground
+car-park interruption, disturbance and persistent discrepancy are FIT-native;
+and the ordinary-control discrepancy is already present in FIT. Measurement
+records must therefore keep **observation provenance** (retained, supplied
+downstream, missing or unknown) separate from **positional credibility**.
+Neither dimension determines the other. See the
+[cross-activity FIT provenance closure](reviews/gps-fit-provenance-cross-activity-001.md).

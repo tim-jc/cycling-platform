@@ -71,9 +71,15 @@ candidate retained for subsequent research.
 
 ## G3B.3C — Cumulative discrepancy research
 
-**Objective.** Evaluate rolling-window, event-driven excursion and near-zero-reset
-approaches as three independent candidates. Measure accumulation, peak, rate,
-duration, persistence and reconciliation without choosing a production method.
+**Agreed objective.** Investigate whether the temporal structure of cumulative
+disagreement provides useful additional diagnostic evidence about the nature
+and extent of a disturbance. Cumulative discrepancy is not a direct measure of
+GPS error.
+
+The separately commissioned methodology should evaluate magnitude, persistence,
+excursion shape, cancellation and boundary behaviour. Rolling-window,
+event-driven excursion and near-zero-reset representations remain independent
+research candidates rather than approved algorithms or defaults.
 
 **Provenance prerequisite.** The Kingston FIT investigation demonstrated that
 upstream representation processing can create or materially reshape cumulative
@@ -83,6 +89,13 @@ coordinates, and must not interpret arithmetic cancellation as positional
 recovery. FIT-native and Strava-derived trajectories are separate research
 representations where both exist. This is a design constraint, not authority to
 commence G3B.3C.
+
+The empirical comparison set must preserve four contrasting patterns: Kingston
+downstream representation processing; Cannon Street FIT-native positional
+displacement with ordinary measurements; the FIT-native underground car-park
+interruption and persistent discrepancy; and the FIT-native isolated discrepancy
+during credible ordinary movement. These cases are examples and counterexamples,
+not a population sample.
 
 **Deliverables.** Three independently reproducible implementations or research
 prototypes; shared case/evaluation harness; parameter-sensitivity results;

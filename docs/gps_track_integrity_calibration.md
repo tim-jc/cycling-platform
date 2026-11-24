@@ -603,6 +603,27 @@ were inspected, and live full-stream MariaDB comparison was unavailable. The
 original FIT archive is not available for every activity. Existing accepted
 measurement results remain valid for the representation they measured.
 
+## Cross-activity FIT provenance closure
+
+The owner accepted and closed the bounded archive reconnaissance and three-case
+comparison on 24 November 2026. Canonical external evidence is preserved at:
+
+`~/Documents/Cycling/audits/gps-fit-cross-activity-provenance-v1-2026-11-24/`
+
+Together with Kingston, the studies demonstrate downstream-supplied positions
+and reshaped discrepancy in Kingston; FIT-native displacement with ordinary
+measurements in Cannon Street (`31690375`); a FIT-native interruption,
+disturbance and discrepancy that persists through recovery in `1128729284`; and
+a FIT-native isolated discrepancy during credible ordinary movement in
+`44605096`.
+
+Observation provenance and positional credibility remain separate. Neither
+reported-distance representation is ground truth; agreement is not accuracy,
+disagreement is not positional error, cancellation is not recovery, and
+persistence is not continuing disturbance. The selected cases establish
+possibilities, not prevalence or device-generation effects. No label,
+qualification policy or accepted measurement changed.
+
 The owner-approved research direction divides G3B.3 into seven independently
 commissioned and accepted increments: measurement consolidation, independent
 diagnostics, cumulative discrepancy research, multi-scale contextual analysis,

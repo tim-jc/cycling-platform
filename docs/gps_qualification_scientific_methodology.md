@@ -23,6 +23,14 @@ meanings. Reported distance is not assumed independent or authoritative.
 Agreement establishes consistency, not positional accuracy; disagreement
 establishes inconsistency, not necessarily positional error.
 
+Observation provenance is a separate conceptual dimension from positional
+credibility. A position may be retained from an original recording, supplied by
+downstream processing, missing from the original representation or of unknown
+origin; none is itself a qualification outcome. The accepted FIT studies show
+downstream-supplied Kingston positions, FIT-native but geographically displaced
+Cannon Street positions, a FIT-native car-park disturbance and a FIT-native
+discrepancy during credible ordinary movement.
+
 ## Pillar 1 — detection
 
 Anomalous movement and inaccurate position are different phenomena:
@@ -65,6 +73,11 @@ reconciliation event. By contrast, credible activity `44605096` has an isolated
 accumulates small divergence, and underground disturbances may recover
 geographically without resetting accumulated discrepancy. No rolling window,
 reset tolerance or episode threshold is selected here.
+
+Cross-activity provenance further shows that arithmetic cancellation does not
+establish geographic recovery and persistent cumulative discrepancy does not
+establish continuing disturbance. Four deliberately selected activities do not
+establish prevalence or device-generation effects.
 
 ## Pillar 3 — specificity
 
