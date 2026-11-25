@@ -74,3 +74,20 @@ records must therefore keep **observation provenance** (retained, supplied
 downstream, missing or unknown) separate from **positional credibility**.
 Neither dimension determines the other. See the
 [cross-activity FIT provenance closure](reviews/gps-fit-provenance-cross-activity-001.md).
+
+## Recorded-speed research boundary
+
+The accepted three-way FIT study compared geographic displacement, original FIT
+reported-distance increments and endpoint-integrated recorded speed. These are
+three representations, not three independently derived measurements or three
+independent sources of evidence. Decoded `speed` and `enhanced_speed` were
+identical in availability and value in all four recordings and must not be
+treated as independent evidence.
+
+Preceding-endpoint, subsequent-endpoint and trapezoidal integration are
+alternative research approximations. Missing speed, nonpositive elapsed time,
+timer interruption and prolonged unobserved intervals remain unavailable;
+accumulation restarts rather than bridging them. The exploratory continuity
+limit is not a diagnostic threshold, and no universal integration convention
+has been selected. See the
+[three-way movement closure](reviews/gps-fit-three-way-measurement-001.md).

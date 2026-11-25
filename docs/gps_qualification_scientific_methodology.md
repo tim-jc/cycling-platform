@@ -31,6 +31,14 @@ downstream-supplied Kingston positions, FIT-native but geographically displaced
 Cannon Street positions, a FIT-native car-park disturbance and a FIT-native
 discrepancy during credible ordinary movement.
 
+The accepted three-way FIT study further separates positional credibility,
+movement consistency, measurement consistency and measurement provenance.
+Recorded speed can expose availability, continuity and contradiction, but does
+not establish geographic accuracy, reconstruct missing positions or provide an
+independent reference. Three pairwise differences among geographic, reported and
+speed-integrated distance are algebraically dependent; majority-vote arbitration
+is not authorised.
+
 ## Pillar 1 — detection
 
 Anomalous movement and inaccurate position are different phenomena:

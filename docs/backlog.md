@@ -344,6 +344,14 @@ Near term:
   identities with explicit confidence and lineage, and support bounded research
   access; this is nonblocking for G3B.3C and does not authorise production FIT
   ingestion, schema changes, archive relocation or a physical migration
+* characterise the operational Strava speed representation before using
+  speed-derived evidence in GPS qualification policy: inventory historical
+  stream availability, establish Raw/Silver lineage and FIT preservation or
+  transformation, compare with Strava reported-distance increments, investigate
+  smoothing/redistribution/temporal alignment and Kingston's downstream-supplied
+  movement interval, and distinguish FIT-originated from other sources where
+  evidence permits; this is research-only, must separate observation from
+  inferred mechanism, and is not a prerequisite for G3B.3C
 
 * expand automated tests where they reduce regression risk
 * add raw data quality checks comparing promoted columns to source payloads

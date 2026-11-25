@@ -97,6 +97,13 @@ interruption and persistent discrepancy; and the FIT-native isolated discrepancy
 during credible ordinary movement. These cases are examples and counterexamples,
 not a population sample.
 
+Speed-derived context may be considered where its representation provenance,
+integration convention and common interval eligibility are explicit. It is not
+required for cumulative-discrepancy research and must not bridge unavailable
+evidence. Accumulated discrepancy level, active accumulation, arithmetic
+cancellation, positional disturbance and geographic recovery remain distinct.
+The detailed G3B.3C methodology still requires separate owner review.
+
 **Deliverables.** Three independently reproducible implementations or research
 prototypes; shared case/evaluation harness; parameter-sensitivity results;
 interactive owner-review material for Kingston, clean movement, isolated credible

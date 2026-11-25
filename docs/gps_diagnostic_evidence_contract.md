@@ -85,3 +85,10 @@ retained FIT positions; the ordinary control shows a FIT-native numerical
 inconsistency during credible movement; and the car-park case shows geographic
 recovery while accumulated discrepancy persists. Diagnostic evidence must not
 infer one dimension from the other.
+
+Speed-derived research evidence must retain the original speed representation,
+integration convention, endpoint lineage, elapsed time, timer state, continuity
+eligibility and reason for unavailability. It is contextual measurement evidence,
+not a position reconstruction or credibility outcome. The three pairwise signed
+differences among geographic, reported and integrated-speed distance are
+algebraically related and must not be presented as independent votes.

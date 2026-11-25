@@ -632,3 +632,34 @@ evaluation subject to evidence partitioning. Measurement work begins with an
 inventory of existing capabilities. The existing holdout remains sealed, and
 independent diagnostic evaluation must not consume evidence reserved for later
 qualification-policy evaluation.
+
+## Three-way FIT movement measurement closure
+
+The owner accepted the bounded three-way movement investigation on 25 November
+2026. Its immutable evidence package is preserved at:
+
+`~/Documents/Cycling/audits/gps-fit-three-way-measurement-v1-2026-11-25/`
+
+The investigation compared geographic displacement, FIT reported-distance
+increments and distance estimated from FIT recorded speed under preceding,
+subsequent and trapezoidal endpoint conventions. These are three
+representations, not three established independent measurements or sources of
+evidence. Speed and enhanced speed were the same representation in the four
+recordings, and the three pairwise signed differences are algebraically
+dependent.
+
+Kingston FIT records 1460-1470 have neither position nor recorded speed while
+reported distance is stagnant, so speed supplies no missing movement evidence.
+Cannon Street retains close three-way numerical agreement through known
+geographic displacement. The car-park 91-second interval and prolonged timer
+interruption are ineligible for speed integration, without invalidating the
+separately observed geographic and reported-distance measurements. At ordinary
+control observations 785-786, all three speed estimates are closer to
+geographic than reported distance, but do not arbitrate truth.
+
+No universal integration convention or continuity threshold was established.
+Recorded speed may provide contextual evidence about movement, availability and
+contradictions, but does not establish geographic accuracy or reconstruct
+missing positions. G3B.3C remains separately governed cumulative-discrepancy
+research; speed context is optional only when its provenance, convention and
+common interval support are explicit.
