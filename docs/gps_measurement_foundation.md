@@ -91,3 +91,12 @@ accumulation restarts rather than bridging them. The exploratory continuity
 limit is not a diagnostic threshold, and no universal integration convention
 has been selected. See the
 [three-way movement closure](reviews/gps-fit-three-way-measurement-001.md).
+
+## Whole-recording cumulative disagreement
+
+Continuity is not a single flag: observation spacing, logged timer state,
+geographic path and comparable measurement support answer different questions.
+Neither an absent timer stop nor calculable endpoint displacement proves
+continuous observation. Keep across-pause endpoint totals separate from
+sequence-local accumulation. See the
+[G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).

@@ -572,7 +572,7 @@ their explicit parameter grid is exploratory. Sixteen calibration windows were
 evaluated without inspecting the holdout. The implementation and external
 research package were owner-accepted and G3B.3B was closed on 22 November 2026.
 No diagnostic threshold, qualification rule or operational classification was
-approved. G3B.3C has not commenced.
+approved in G3B.3B.
 
 ## Kingston FIT provenance investigation
 
@@ -663,3 +663,11 @@ contradictions, but does not establish geographic accuracy or reconstruct
 missing positions. G3B.3C remains separately governed cumulative-discrepancy
 research; speed context is optional only when its provenance, convention and
 common interval support are explicit.
+
+## Whole-recording cumulative disagreement
+
+G3B.3C.1 was owner-accepted and closed on 26 November 2026. The four complete
+FIT recordings provide numerical context, not geographically validated
+background behaviour. The Reading and car-park clarifications are retained
+in the closure record without modifying the immutable package. See the
+[G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).

@@ -50,8 +50,7 @@ proposed additions before G3B.3B.
 
 ## G3B.3B — Independent diagnostics
 
-**Milestone status.** Owner-accepted and closed on 22 November 2026. G3B.3C has
-not commenced.
+**Milestone status.** Owner-accepted and closed on 22 November 2026.
 
 **Objective.** Develop temporal, repetition, implied-movement, bearing and
 distance-consistency diagnostics independently using the common evaluation
@@ -102,7 +101,19 @@ integration convention and common interval eligibility are explicit. It is not
 required for cumulative-discrepancy research and must not bridge unavailable
 evidence. Accumulated discrepancy level, active accumulation, arithmetic
 cancellation, positional disturbance and geographic recovery remain distinct.
-The detailed G3B.3C methodology still requires separate owner review.
+
+**G3B.3C.1 — Complete.** Owner-accepted and closed on 26 November 2026.
+Whole-recording characterisation and subsequent clarifications are recorded
+in the [C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).
+Arithmetic cancellation stays a descriptive supporting statistic, not
+independent evidence or an established diagnostic candidate.
+
+**G3B.3C.2 — Pending.** Separate methodological review and owner authorisation
+are required. Proposed work: local signed change, local absolute disagreement,
+persistence and concentration, with observation count, elapsed time and both
+distance denominators on explicitly common support. Keep sparse endpoint
+contributions separate. No operational windows, thresholds or preferred
+normalisation have been selected.
 
 **Deliverables.** Three independently reproducible implementations or research
 prototypes; shared case/evaluation harness; parameter-sensitivity results;

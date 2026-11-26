@@ -195,3 +195,11 @@ future design work.
    be partitioned over time?
 7. Which source/representation lineage is required before production
    reproducibility and invalidation are possible?
+
+## Whole-recording cumulative disagreement
+
+Distinguish magnitude, persistence and concentration. A single large pair can
+leave a persistent level without sustained disagreement. Arithmetic cancellation
+summarises signed contributions on a stated support; it neither locates nor
+confirms geographic recovery. See the
+[G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).

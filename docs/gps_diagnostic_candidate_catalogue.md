@@ -44,3 +44,10 @@ Missing or malformed inputs remain explicit. No diagnostic silently repairs,
 interpolates or map-matches evidence. Parameter exploration must preserve the
 calibration/holdout split and separate development examples from later independent
 validation evidence.
+
+## Whole-recording cumulative disagreement
+
+C.1 did not establish incremental diagnostic utility for positional inaccuracy.
+Retain cancellation as a supporting arithmetic summary, not an independent
+candidate. Evaluate magnitude, persistence and concentration separately. See the
+[G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).

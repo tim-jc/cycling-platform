@@ -324,7 +324,9 @@ Near term:
 * G3B.2B scientific diagnostic methodology was owner-accepted and closed on
   20 November 2026; G3B.3A measurement consolidation was owner-accepted and
   closed on 20 November 2026; G3B.3B independent diagnostics were owner-accepted
-  and closed on 22 November 2026, while G3B.3C-G3B.3G remain uncommenced; evidence
+  and closed on 22 November 2026; G3B.3C.1 was owner-accepted and closed on
+  26 November 2026. G3B.3C.2 awaits separate methodological review and owner
+  authorisation; G3B.3D–G3B.3G remain uncommenced. Evidence
   partitioning must preserve independent
   diagnostic and later qualification-policy evaluation before holdout exposure
 * require G3B.3C cumulative-discrepancy research to retain representation

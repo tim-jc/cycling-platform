@@ -92,3 +92,11 @@ eligibility and reason for unavailability. It is contextual measurement evidence
 not a position reconstruction or credibility outcome. The three pairwise signed
 differences among geographic, reported and integrated-speed distance are
 algebraically related and must not be presented as independent votes.
+
+## Whole-recording cumulative disagreement
+
+Research cumulative evidence should declare its interval population, timer
+log coverage, sequence breaks, denominator and any separate endpoint treatment.
+Aggregate contributions across sequences without drawing a connected trajectory.
+Unknown timer state is not evidence of uninterrupted operation. See the
+[G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).

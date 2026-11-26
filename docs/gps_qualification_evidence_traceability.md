@@ -31,3 +31,12 @@ Primary sources are the v2 decision ledger, contextual findings, boundary
 register and quantitative verification in
 `~/Documents/Cycling/audits/gps-qualification-stage2ca-scientific-reconciliation-v2-2026-11-20`.
 The holdout partition was not inspected.
+
+## Whole-recording cumulative disagreement
+
+C.1 contrasts whole-recording original FIT results with focused geographic
+review: Reading FIT 10420→10421 dominates Kingston's total; all 70 added
+car-park endpoint pairs overlap timer pauses and contribute positively.
+Cannon Street and the ordinary control disagree in opposite directions with
+any simple numerical-to-geographic interpretation. See the
+[G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).
