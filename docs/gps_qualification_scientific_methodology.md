@@ -216,3 +216,26 @@ evidence on comparable support. Shared inputs or mathematical relationships do
 not independently corroborate a finding. Surrounding observations are context,
 not presumed geographically accurate. See the
 [consolidated research plan](gps_qualification_g3b3_research_plan.md).
+
+### Native grain and attribution
+
+Preserve observation, pair, triplet, window and recording measurements at
+their native grain with explicit provenance and support. A row anchored to a
+pair may still depend on a third observation; do not flatten that dependency.
+Measurement support is what was used to compute the result. Evidence association
+is the observation or connecting geometry the result may inform. Attribution
+identifies what is reasonably responsible and requires additional evidence;
+association alone is not attribution. Positional qualification concerns
+individual observations. Assess connecting geometry separately.
+
+### Classification by exception
+
+The owner-approved conceptual representation documents assessment at activity
+level and exceptions at sample level. A sample without an exception inherits
+acceptance only from a valid, completed activity assessment that explicitly
+establishes default acceptance. Unavailable or insufficient required evidence
+must not silently confer acceptance. Assessment validity is bound to the
+qualification methodology and the underlying source data revision; stale
+assessments cannot establish inherited acceptance. Acceptance means sufficient
+positional credibility for the intended purpose, not proven geographic accuracy.
+This is an architectural principle, not a policy, decision criterion or schema.

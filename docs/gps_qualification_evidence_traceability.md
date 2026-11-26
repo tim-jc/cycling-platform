@@ -54,3 +54,9 @@ incremental-utility objectives forward. Link each comparison to original
 reviewed windows, measurement support and dependencies. Do not generalise
 local geographic review to a whole recording or expose the holdout. See the
 [consolidated research plan](gps_qualification_g3b3_research_plan.md).
+
+D1 links native diagnostic support and existing geographic reviews without
+attributing responsibility. Exact pair matches require representation and
+measured-value checks; a nested window is context, not independent
+corroboration. Numeric overlap in FIT and Silver indices is not an identity
+match. See the [D1 evidence matrix and limitations](reviews/gps-comparable-diagnostic-evidence-g3b3d1-001.md).

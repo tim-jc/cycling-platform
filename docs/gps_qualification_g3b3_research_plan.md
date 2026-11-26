@@ -1,7 +1,7 @@
 # G3B.3 candidate diagnostic research plan
 
 Status: owner-approved consolidation; A, B, C.1 and C.2 accepted and closed;
-D is next, not commissioned
+D1 owner-accepted and closed; D2 justified but not commissioned
 
 ## Research governance
 
@@ -118,8 +118,8 @@ inaccuracy or improved delimitation was not established.
 **Owner-approved consolidation — 26 November 2026.** C.3 contextual comparison,
 C.4 geographic assessment and C.5 incremental diagnostic utility are superseded
 through consolidation into D, not completed empirically. C.1 and C.2 remain
-accepted and closed. D is next, pending a separate bounded commission; E–G
-are retained and unstarted.
+accepted and closed. D1 was separately commissioned; D2–D3 and E–G are
+retained and unstarted.
 
 | Superseded increment | Outstanding scientific objective | Revised destination |
 |---|---|---|
@@ -175,7 +175,13 @@ controls, and reviewed onset/recovery without compelling numerical signatures.
 Do not generalise reviewed windows to complete recordings. Population expansion
 requires justification and separate owner approval; preserve the holdout.
 
-### Proposed delivery sequence — awaiting approval
+### Approved delivery sequence — separate research gates
+
+D1 was owner-accepted and closed on 26 November 2026; see the
+[comparable evidence review](reviews/gps-comparable-diagnostic-evidence-g3b3d1-001.md).
+Proceeding to D2 still requires a separate commission. D1 does
+not determine whether activity-wide default acceptance and sample-level
+exceptions are scientifically defensible.
 
 | Step | Objective and reuse | Open methods | Deliverable and owner decision | Exclusions and criterion to proceed |
 |---|---|---|---|---|
