@@ -327,12 +327,19 @@ Near term:
   and closed on 22 November 2026; G3B.3C.1 was owner-accepted and closed on
   26 November 2026, as was G3B.3C.2. C.3–C.5 are superseded, not empirically
   completed; their objectives transfer into G3B.3D. D1 comparable evidence
-  was owner-accepted and closed on 26 November 2026; D2 is justified but
-  uncommissioned, and D2–D3 and E–G remain unstarted. See the
+  was owner-accepted and closed on 26 November 2026, as was D2. D3 is justified
+  but uncommissioned; D3 and E–G remain unstarted. See the
   [consolidated plan](gps_qualification_g3b3_research_plan.md) for deferrals
   and reopening criteria. Evidence
   partitioning must preserve independent
   diagnostic and later qualification-policy evaluation before holdout exposure
+* after implementation, plan prospective geographic validation on deliberate
+  exploration rides: reconcile planned and executed movement with recorded
+  positions and qualified tiles. Prioritise consequential discrepancies,
+  especially false-positive tile qualification, and periodically sample
+  apparently successful outcomes. Apply the
+  [proportionality principle](gps_qualification_scientific_methodology.md#proportionality-and-prospective-validation)
+  at remaining research gates; no prospective work is authorised here
 * require G3B.3C cumulative-discrepancy research to retain representation
   provenance: Kingston activity `15562928333` demonstrates that Strava can
   supply coordinates and redistribute distance across missing FIT position

@@ -1,7 +1,7 @@
 # G3B.3 candidate diagnostic research plan
 
 Status: owner-approved consolidation; A, B, C.1 and C.2 accepted and closed;
-D1 owner-accepted and closed; D2 justified but not commissioned
+D1 and D2 owner-accepted and closed; D3 justified but not commissioned
 
 ## Research governance
 
@@ -118,7 +118,7 @@ inaccuracy or improved delimitation was not established.
 **Owner-approved consolidation — 26 November 2026.** C.3 contextual comparison,
 C.4 geographic assessment and C.5 incremental diagnostic utility are superseded
 through consolidation into D, not completed empirically. C.1 and C.2 remain
-accepted and closed. D1 was separately commissioned; D2–D3 and E–G are
+accepted and closed. D1 and D2 were separately commissioned; D3 and E–G are
 retained and unstarted.
 
 | Superseded increment | Outstanding scientific objective | Revised destination |
@@ -179,9 +179,11 @@ requires justification and separate owner approval; preserve the holdout.
 
 D1 was owner-accepted and closed on 26 November 2026; see the
 [comparable evidence review](reviews/gps-comparable-diagnostic-evidence-g3b3d1-001.md).
-Proceeding to D2 still requires a separate commission. D1 does
-not determine whether activity-wide default acceptance and sample-level
-exceptions are scientifically defensible.
+D2 used that evidence for an
+[exception-led comparison](reviews/gps-diagnostic-interactions-g3b3d2-001.md)
+owner-accepted and closed on 26 November 2026. D3 requires separate
+authorisation. Neither increment establishes activity-wide default acceptance
+or sample-level rules.
 
 | Step | Objective and reuse | Open methods | Deliverable and owner decision | Exclusions and criterion to proceed |
 |---|---|---|---|---|
@@ -199,11 +201,25 @@ scales, thresholds, weights, event rules, qualification criteria or real-time
 design are selected. Retain the preference to avoid false-positive tile
 qualification without introducing a policy.
 
+Under the
+[proportionality and prospective validation principle](gps_qualification_scientific_methodology.md#proportionality-and-prospective-validation),
+judge further effort by its likely effect on geographic qualification, not
+the complexity of explaining past anomalies. D3 remains a bounded assessment
+of incremental positional utility on existing evidence. If it is negative or
+inconclusive, consider closing the line of inquiry rather than expanding it.
+Do not make exhaustive retrospective explanation a prerequisite for later
+implementation. After implementation, prioritise prospective reconciliation
+of deliberate exploration rides and investigate consequential discrepancies,
+especially false-positive tile qualification; periodically check apparently
+successful outcomes. This plans validation only and does not authorise it.
+
 
 ## G3B.3E — Diagnostic episode modelling
 
-**Status.** Retained; detailed scope is informed by D. Require evidence that
-meaningful detection or delimitation is feasible before commissioning E.
+**Status.** Retained; detailed scope is informed by D. Before commissioning E,
+require evidence that meaningful detection or delimitation is feasible and a
+credible prospect that formal episode modelling would materially improve
+geographic qualification. Otherwise defer or close the direction at owner review.
 
 **Objective.** Model overlapping diagnostic episodes without claiming that they
 are positional-disturbance intervals.

@@ -65,3 +65,8 @@ D prioritises interactions among accepted candidates. Retain individual evidence
 and supporting temporal measures without inventing a weighted score, tuning
 windows or requiring standalone reset or event-detection prototypes. See the
 [consolidated research plan](gps_qualification_g3b3_research_plan.md).
+
+D2 distinguishes reinforcement, disambiguation, contradiction, localisation
+and redundancy. Prioritise combinations that change interpretation; related
+metrics can be complementary without being independent. See the
+[D2 comparison](reviews/gps-diagnostic-interactions-g3b3d2-001.md).

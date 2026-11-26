@@ -239,3 +239,48 @@ qualification methodology and the underlying source data revision; stale
 assessments cannot establish inherited acceptance. Acceptance means sufficient
 positional credibility for the intended purpose, not proven geographic accuracy.
 This is an architectural principle, not a policy, decision criterion or schema.
+
+### Exceptions to expected diagnostic relationships
+
+Prioritise exceptions to expected diagnostic relationships, including
+contradictions between numerical evidence and independently reviewed geographic
+credibility. Ordinary measurement behaviour is contextual reference evidence:
+focus investigation on combinations that could materially change interpretation.
+Mutual consistency across most comparable measurements is a working empirical
+expectation, not an established fact. Exceptions need not be sparse. Agreement
+does not establish positional credibility, disagreement does not establish
+inaccuracy, and multiple adverse measurements do not necessarily provide
+independent corroboration.
+
+### Proportionality and prospective validation
+
+Research and ongoing validation effort must be proportionate to the expected
+effect on geographic qualification outcomes, not to the magnitude or
+complexity of positional uncertainty alone. Prioritise consequential errors
+and prospective empirical validation over exhaustive retrospective explanation.
+
+Distinguish positional inaccuracy from its geographic consequence. A wrong
+position may remain within the correct tile, enter a tile already independently
+and legitimately qualified, incorrectly qualify an otherwise unvisited tile,
+or prevent qualification of a genuinely visited tile. Legitimate observations
+from other activities provide redundancy in lifetime coverage. The prevalence
+of consequential errors has not been quantified and must not be inferred from
+the selected calibration cases. These considerations guide investigation
+priority; they do not change the canonical tile qualification rule.
+
+After implementation, reconcile planned movement, actual executed movement,
+recorded positional data and Platform-qualified geographic outcomes on deliberate
+exploration rides. The actual executed route can provide a definitive reference
+for tile visitation when the rider knows the route and relevant boundary
+crossings sufficiently well. It is not survey-grade positional ground truth.
+Prioritise discrepancies that change geographic outcomes, particularly
+false-positive tile qualification. Periodically check apparently successful
+outcomes as well, to detect failures that would otherwise go unnoticed.
+
+Apply proportionality to every remaining research increment. Do not require
+exhaustive explanation of historical anomalies before implementation. Keep D3
+bounded to incremental positional utility on existing evidence. Formal
+disturbance-episode modelling requires a credible prospect of meaningful
+qualification improvement. Negative or inconclusive results may justify
+closing a research direction rather than expanding it. The aim is a defensible,
+practical methodology that can be improved through ongoing validation.

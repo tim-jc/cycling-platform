@@ -60,3 +60,8 @@ attributing responsibility. Exact pair matches require representation and
 measured-value checks; a nested window is context, not independent
 corroboration. Numeric overlap in FIT and Silver indices is not an identity
 match. See the [D1 evidence matrix and limitations](reviews/gps-comparable-diagnostic-evidence-g3b3d1-001.md).
+
+D2 preserves original evidence IDs, native support and review associations.
+Ordinary settings, adverse numerics and geographic assessments remain
+distinct. See the [D2 case findings](reviews/gps-diagnostic-interactions-g3b3d2-001.md)
+for both useful contrasts and undetected geographic boundaries.
