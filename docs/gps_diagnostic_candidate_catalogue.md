@@ -60,3 +60,8 @@ Provisionally lead with the frequency difference and its count denominators;
 retain cancellation and runs as descriptive supports and serial correlation
 and permutation results as research context. See the
 [G3B.3C.2 closure record](reviews/gps-local-cumulative-disagreement-g3b3c2-001.md).
+
+D prioritises interactions among accepted candidates. Retain individual evidence
+and supporting temporal measures without inventing a weighted score, tuning
+windows or requiring standalone reset or event-detection prototypes. See the
+[consolidated research plan](gps_qualification_g3b3_research_plan.md).

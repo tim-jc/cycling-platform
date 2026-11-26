@@ -1,10 +1,11 @@
 # G3B.3 candidate diagnostic research plan
 
-Status: owner-approved research direction; G3B.3A and G3B.3B accepted
+Status: owner-approved consolidation; A, B, C.1 and C.2 accepted and closed;
+D is next, not commissioned
 
 ## Research governance
 
-G3B.3 consists of seven separately authorised and accepted increments. Approval
+G3B.3 retains seven lettered research stages, with C split into subincrements. Approval
 of this plan does not authorise any increment. Each increment requires a bounded
 commission, declared evidence inputs, explicit deliverables and acceptance
 criteria, an owner review gate, and a separate closure decision before the next
@@ -114,47 +115,89 @@ for local-support comparisons, conditional sign-order results and limitations.
 Descriptive utility was demonstrated; additional evidence of positional
 inaccuracy or improved delimitation was not established.
 
-**Remaining research.** C.3–C.5 remain unstarted and subject to owner review.
-Prioritise whether compact cumulative measures complement other diagnostic
-families and contextual evidence before pursuing more elaborate stochastic
-models. Shared support definitions and comparison tooling may be consolidated;
-the closure record proposes options for separate owner approval without
-changing the outstanding deliverables or acceptance gates.
+**Owner-approved consolidation — 26 November 2026.** C.3 contextual comparison,
+C.4 geographic assessment and C.5 incremental diagnostic utility are superseded
+through consolidation into D, not completed empirically. C.1 and C.2 remain
+accepted and closed. D is next, pending a separate bounded commission; E–G
+are retained and unstarted.
 
-**Deliverables.** Three independently reproducible implementations or research
-prototypes; shared case/evaluation harness; parameter-sensitivity results;
-interactive owner-review material for Kingston, clean movement, isolated credible
-steps, underground disturbances and non-reconciling examples.
+| Superseded increment | Outstanding scientific objective | Revised destination |
+|---|---|---|
+| C.3 — Contextual comparison | Compare local signed/absolute change, active accumulation versus persistent level, concentration, excursion shape, cancellation and boundary behaviour across scales and movement contexts; preserve support, sparse endpoints, cadence and missingness. | D1 defines comparable support; D2 evaluates context and scale sensitivity using C.1/C.2 rather than duplicating their characterisation. |
+| C.4 — Geographic assessment | Compare numerical starts, ends and excursions with independently reviewed positional disturbance, credible controls and legitimate interruptions; document misses, false flags, contradictory cases and unavailable evidence. | D2 aligns existing geographic and numerical evidence; D3 assesses presence and delimitation separately, preserving provenance in owner-review material. |
+| C.5 — Incremental diagnostic utility | Test whether temporal structure adds useful information beyond segment magnitudes, concentration and unordered summaries, and beyond other diagnostic families; distinguish descriptive gains from positional utility. | D3 compares individual-family observations with combined evidence on the same cases and support, documenting gains, misses, legitimate flags, sensitivity and uncertainty. |
 
-**Acceptance criteria.** No approach is treated as default; active accumulation
-is distinguished from persistence; each approach reports detection, misses,
-legitimate flags, sensitivity and missing evidence; interactive findings are
-preserved with provenance; no reset tolerance, window or qualification threshold
-is selected.
+The prior plan stated the C objectives and prototype requirements jointly; this
+mapping uses the owner-assigned C.3–C.5 titles, not a claim that individual
+commissions existed. No scientific objective is lost. The former deliverable of
+three standalone implementations is not transferred as a requirement: new
+rolling calculations are justified only by a specific contextual support gap;
+standalone event-driven and near-zero-reset prototypes are deferred. Formal
+episode lifecycle semantics remain E, not D.
 
-**Owner gate.** Owner reviews the empirical comparisons and decides which, if
-any, proceed as research diagnostics.
+## G3B.3D — Multi-scale contextual and combined diagnostic analysis
 
-## G3B.3D — Multi-scale contextual analysis
+**Objective.** Investigate whether complementary diagnostic measurements across
+local scales and movement contexts add evidence about the presence, nature and
+extent of positional disturbances. Study how existing evidence interacts rather
+than adding measurement families.
 
-**Objective.** Investigate contextual behaviour using both observation-count and
-elapsed-time windows. Immediate scope is retrospective whole-activity analysis;
-future real-time/streaming use is a distinct, deferred problem.
+- **Complementarity:** What changes the interpretation beyond the individual
+  measurements? Identify mathematical relationships and shared inputs before
+  treating signals as additional information.
+- **Corroboration:** When unusual signals coincide, test whether the combination
+  adds distinct evidence or repeats a common position, timestamp or distance
+  dependency.
+- **Contradiction:** Preserve adverse numerical evidence during credible movement
+  and numerically ordinary behaviour during known displacement; neither overrides
+  the other automatically.
+- **Context:** Compare surrounding behaviour across scales to distinguish
+  movement, interruptions, processing effects and positional disturbance where
+  evidence permits. Surrounding samples are not presumed geographically credible.
 
-**Deliverables.** Explicit count-window and time-window semantics; retrospective
-context calculations; parameter-sensitivity comparisons; boundary and missing-
-context behaviour; tests showing how sustained displacement can form a misleading
-local baseline.
+Reuse the accepted measurement foundation and independent spatiotemporal
+discontinuity, repetition/stagnation, implied speed and directional measures,
+plus local signed/absolute distance disagreement, concentration and temporal
+organisation. Cumulative trajectories, cancellation, run lengths, serial
+dependence and random-order comparisons remain supporting capabilities only
+where justified. Keep FIT and downstream representations separate as appropriate;
+record provenance, availability and common support. Observation, timer,
+geographic and measurement continuity are distinct. Do not reconstruct or bridge
+unavailable support. Neither distance is ground truth; disorder does not imply
+positional error, and random order is not a model of accurate GPS recording.
+Numerical disagreement and positional disturbance can have different boundaries.
 
-**Acceptance criteria.** Window bases are never conflated; irregular sampling and
-partial windows remain explicit; reordered-input determinism and activity-boundary
-behaviour are verified; legitimate stationary/ordinary controls and missed
-disturbances are reported; no real-time design or contextual score is introduced.
+**Initial evidence.** Existing immutable calibration cases only: credible
+ordinary movement with large disagreement, Cannon Street’s numerically ordinary
+displacement, Kingston downstream reconstruction and cancellation, Reading’s
+sparse endpoint pair, car-park timer pauses, reviewed repetition/stationary
+controls, and reviewed onset/recovery without compelling numerical signatures.
+Do not generalise reviewed windows to complete recordings. Population expansion
+requires justification and separate owner approval; preserve the holdout.
 
-**Owner gate.** Owner accepts the retrospective evidence and determines whether
-any real-time investigation is warranted later.
+### Proposed delivery sequence — awaiting approval
+
+| Step | Objective and reuse | Open methods | Deliverable and owner decision | Exclusions and criterion to proceed |
+|---|---|---|---|---|
+| D1 — Comparable evidence | Align G3B.3A/B outputs, C.1/C.2 support and immutable review references. | Common support, count versus clock alignment, partial windows, irregular cadence, representation and sparse endpoint treatment. | Owner reviews a traceable case/evidence matrix, dependency inventory and support/availability contract. | No new diagnostics or empirical population. Proceed only if enough comparable evidence remains for a meaningful contrast; otherwise document the gap. |
+| D2 — Interactions and context | Use D1 to examine complementarity, corroboration, contradiction and context across descriptive scales and movement conditions. | Which contextual comparisons are credible, cadence/movement conditioning, legitimate dependence, exchangeability and sensitivity to gaps/boundaries. | Owner reviews case comparisons and counterexamples, including missing evidence and whether context changes interpretation. | No event rules, stochastic model selection or geographic relabelling. Proceed only for a concrete incremental-utility question that is novel, useful and proportionate. |
+| D3 — Incremental positional utility | Compare individual-family and combined interpretations on common support against existing review; distinguish presence, nature and extent. | Qualitative comparison protocol, treatment of disagreement or uncertainty, and separate evidence for detection and delimitation. | Owner reviews gains, misses, legitimate flags, scale sensitivity and unresolved cases; decides whether findings justify E or require deferral. Negative and inconclusive results are valid. | No holdout, prevalence/performance claims, scores or qualification. Proceed to episode research only if meaningful detection or delimitation is feasible. |
+
+Apply novelty, potential GPS qualification utility and proportionality at every
+gate. Defer elaborate stochastic models, device-specific distance estimation
+mechanisms, standalone cumulative reset rules and event-detection prototypes,
+optimised windows and weighted scores. Reopen only when a specific gap is shown
+by evidence, the expected benefit justifies the effort, and the owner separately
+authorises it. Preserve capabilities and unresolved limitations. No operational
+scales, thresholds, weights, event rules, qualification criteria or real-time
+design are selected. Retain the preference to avoid false-positive tile
+qualification without introducing a policy.
+
 
 ## G3B.3E — Diagnostic episode modelling
+
+**Status.** Retained; detailed scope is informed by D. Require evidence that
+meaningful detection or delimitation is feasible before commissioning E.
 
 **Objective.** Model overlapping diagnostic episodes without claiming that they
 are positional-disturbance intervals.
@@ -173,6 +216,8 @@ diagnostic and geographic boundaries may disagree explicitly.
 
 ## G3B.3F — Cross-diagnostic synthesis
 
+**Status.** Retained; use D's findings rather than repeating its case analysis.
+
 **Objective.** Describe co-occurrence, sequence, lag, contradiction and
 independence among versioned diagnostics without creating a qualification engine.
 
@@ -188,6 +233,8 @@ no composite score, automated classification or policy threshold is produced.
 separate qualification-policy research programme.
 
 ## G3B.3G — Independent evaluation, subject to evidence partitioning
+
+**Status.** Retained; D informs scope, not holdout access or policy evaluation.
 
 **Objective.** Evaluate frozen diagnostics on evidence not used to develop or
 tune them while preserving enough independent evidence for a later qualification

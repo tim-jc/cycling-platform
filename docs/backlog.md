@@ -325,9 +325,11 @@ Near term:
   20 November 2026; G3B.3A measurement consolidation was owner-accepted and
   closed on 20 November 2026; G3B.3B independent diagnostics were owner-accepted
   and closed on 22 November 2026; G3B.3C.1 was owner-accepted and closed on
-  26 November 2026, as was G3B.3C.2. C.3–C.5 and G3B.3D–G3B.3G remain
-  uncommenced. Review potential consolidation and complementary diagnostic
-  utility before authorising further stochastic modelling. Evidence
+  26 November 2026, as was G3B.3C.2. C.3–C.5 are superseded, not empirically
+  completed; their objectives transfer into G3B.3D. D is next, pending a
+  separate commission; E–G remain unstarted. See the
+  [consolidated plan](gps_qualification_g3b3_research_plan.md) for deferrals
+  and reopening criteria. Evidence
   partitioning must preserve independent
   diagnostic and later qualification-policy evaluation before holdout exposure
 * require G3B.3C cumulative-discrepancy research to retain representation

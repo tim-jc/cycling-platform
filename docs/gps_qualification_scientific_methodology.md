@@ -210,3 +210,9 @@ Temporal order adds descriptive information, but does not establish positional
 inaccuracy or improved disturbance delimitation. Random order conditions on
 observed values; it is not a model of accurate recording. See the
 [G3B.3C.2 closure record](reviews/gps-local-cumulative-disagreement-g3b3c2-001.md).
+
+The next research stage examines complementary, corroborating and contradictory
+evidence on comparable support. Shared inputs or mathematical relationships do
+not independently corroborate a finding. Surrounding observations are context,
+not presumed geographically accurate. See the
+[consolidated research plan](gps_qualification_g3b3_research_plan.md).

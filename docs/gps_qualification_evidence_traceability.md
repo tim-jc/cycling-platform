@@ -48,3 +48,9 @@ The ordinary control exhibits the largest aggregate transition deficit
 The Kingston primary FIT tally is 1,700 exact zeros, not 1,698 as stated in
 the immutable narrative; switch results are unchanged. See the
 [G3B.3C.2 closure record](reviews/gps-local-cumulative-disagreement-g3b3c2-001.md).
+
+The consolidated D plan carries C.3 contextual, C.4 geographic and C.5
+incremental-utility objectives forward. Link each comparison to original
+reviewed windows, measurement support and dependencies. Do not generalise
+local geographic review to a whole recording or expose the holdout. See the
+[consolidated research plan](gps_qualification_g3b3_research_plan.md).
