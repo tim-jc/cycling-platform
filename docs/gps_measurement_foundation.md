@@ -100,3 +100,10 @@ Neither an absent timer stop nor calculable endpoint displacement proves
 continuous observation. Keep across-pause endpoint totals separate from
 sequence-local accumulation. See the
 [G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).
+
+## Local cumulative disagreement and temporal structure
+
+Temporal summaries inherit accepted eligibility and sequence breaks. Exact
+zero is a calculated value, not missing support; do not bridge zeros when
+counting adjacent nonzero sign changes. Pair-index lags do not fix elapsed time. See the
+[G3B.3C.2 closure record](reviews/gps-local-cumulative-disagreement-g3b3c2-001.md).

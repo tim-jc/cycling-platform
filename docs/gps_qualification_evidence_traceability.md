@@ -40,3 +40,11 @@ car-park endpoint pairs overlap timer pauses and contribute positively.
 Cannon Street and the ordinary control disagree in opposite directions with
 any simple numerical-to-geographic interpretation. See the
 [G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).
+
+## Local cumulative disagreement and temporal structure
+
+The ordinary control exhibits the largest aggregate transition deficit
+(−11.09 pp), although only its reviewed focus is geographically assessed.
+The Kingston primary FIT tally is 1,700 exact zeros, not 1,698 as stated in
+the immutable narrative; switch results are unchanged. See the
+[G3B.3C.2 closure record](reviews/gps-local-cumulative-disagreement-g3b3c2-001.md).

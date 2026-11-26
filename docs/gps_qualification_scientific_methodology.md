@@ -203,3 +203,10 @@ leave a persistent level without sustained disagreement. Arithmetic cancellation
 summarises signed contributions on a stated support; it neither locates nor
 confirms geographic recovery. See the
 [G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).
+
+## Local cumulative disagreement and temporal structure
+
+Temporal order adds descriptive information, but does not establish positional
+inaccuracy or improved disturbance delimitation. Random order conditions on
+observed values; it is not a model of accurate recording. See the
+[G3B.3C.2 closure record](reviews/gps-local-cumulative-disagreement-g3b3c2-001.md).

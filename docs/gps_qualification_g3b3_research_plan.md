@@ -108,12 +108,18 @@ in the [C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).
 Arithmetic cancellation stays a descriptive supporting statistic, not
 independent evidence or an established diagnostic candidate.
 
-**G3B.3C.2 — Pending.** Separate methodological review and owner authorisation
-are required. Proposed work: local signed change, local absolute disagreement,
-persistence and concentration, with observation count, elapsed time and both
-distance denominators on explicitly common support. Keep sparse endpoint
-contributions separate. No operational windows, thresholds or preferred
-normalisation have been selected.
+**G3B.3C.2 — Complete.** Owner-accepted and closed on 26 November 2026.
+See the [C.2 closure and errata](reviews/gps-local-cumulative-disagreement-g3b3c2-001.md)
+for local-support comparisons, conditional sign-order results and limitations.
+Descriptive utility was demonstrated; additional evidence of positional
+inaccuracy or improved delimitation was not established.
+
+**Remaining research.** C.3–C.5 remain unstarted and subject to owner review.
+Prioritise whether compact cumulative measures complement other diagnostic
+families and contextual evidence before pursuing more elaborate stochastic
+models. Shared support definitions and comparison tooling may be consolidated;
+the closure record proposes options for separate owner approval without
+changing the outstanding deliverables or acceptance gates.
 
 **Deliverables.** Three independently reproducible implementations or research
 prototypes; shared case/evaluation harness; parameter-sensitivity results;

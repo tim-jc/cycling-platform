@@ -671,3 +671,11 @@ FIT recordings provide numerical context, not geographically validated
 background behaviour. The Reading and car-park clarifications are retained
 in the closure record without modifying the immutable package. See the
 [G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).
+
+## Local cumulative disagreement and temporal structure
+
+G3B.3C.2 was owner-accepted and closed on 26 November 2026. The focused
+Kingston, Reading, Cannon Street, car-park and ordinary-control results and
+the Kingston exact-zero narrative erratum are documented without changing
+evidence or geographic assessments. See the
+[G3B.3C.2 closure record](reviews/gps-local-cumulative-disagreement-g3b3c2-001.md).

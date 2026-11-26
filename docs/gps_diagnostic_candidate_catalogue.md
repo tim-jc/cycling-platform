@@ -51,3 +51,12 @@ C.1 did not establish incremental diagnostic utility for positional inaccuracy.
 Retain cancellation as a supporting arithmetic summary, not an independent
 candidate. Evaluate magnitude, persistence and concentration separately. See the
 [G3B.3C.1 closure record](reviews/gps-cumulative-disagreement-g3b3c1-001.md).
+
+## Local cumulative disagreement and temporal structure
+
+Retain local signed and absolute disagreement, largest-pair share, cumulative
+trajectory and excursion descriptions, and observed versus expected sign changes.
+Provisionally lead with the frequency difference and its count denominators;
+retain cancellation and runs as descriptive supports and serial correlation
+and permutation results as research context. See the
+[G3B.3C.2 closure record](reviews/gps-local-cumulative-disagreement-g3b3c2-001.md).
