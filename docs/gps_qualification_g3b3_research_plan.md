@@ -1,8 +1,8 @@
 # G3B.3 candidate diagnostic research plan
 
 Status: owner-approved consolidation; A, B, C.1 and C.2 accepted and closed;
-D1–D3 owner-accepted and closed; E superseded; F next proposed, not commissioned;
-G unstarted
+D1–D3 and F owner-accepted and closed; E superseded;
+G next proposed, uncommissioned and unstarted
 
 ## Research governance
 
@@ -120,7 +120,8 @@ inaccuracy or improved delimitation was not established.
 C.4 geographic assessment and C.5 incremental diagnostic utility are superseded
 through consolidation into D, not completed empirically. C.1 and C.2 remain
 accepted and closed. D1–D3 were separately commissioned and accepted. E is
-superseded, not empirically completed; F and G remain unstarted.
+superseded, not empirically completed; F's conceptual design is accepted and
+closed, and G remains unstarted.
 
 | Superseded increment | Outstanding scientific objective | Revised destination |
 |---|---|---|
@@ -186,7 +187,7 @@ owner-accepted and closed on 26 November 2026. D3 was subsequently commissioned;
 its [bounded comparative review](reviews/gps-incremental-positional-utility-g3b3d3-001.md)
 found descriptive gains without demonstrated positional detection or
 delimitation gains. The owner accepted D3 and superseded E on 27 November
-2026. F is next proposed but not commissioned. No increment establishes
+2026. F was separately commissioned as design only. No increment establishes
 activity-wide default acceptance or sample-level rules.
 
 | Step | Objective and reuse | Open methods | Deliverable and owner decision | Exclusions and criterion to proceed |
@@ -236,8 +237,11 @@ authorisation. F does not depend on a completed episode model.
 
 ## G3B.3F — Cross-diagnostic synthesis
 
-**Status.** Next proposed substantive increment, not commissioned. Reuse D's
-findings and carry forward E's interpretive safeguards without modelling episodes.
+**Status.** Conceptual design owner-accepted and closed on 27 November 2026.
+The [synthesis](reviews/gps-diagnostic-synthesis-g3b3f-001.md) proposes
+diagnostic dispositions, minimum activity assessment semantics, a structural
+comparator, and continuous geographic validation. It retains E's safeguards
+without modelling episodes or authorising implementation.
 
 **Objective.** Describe co-occurrence, sequence, lag, contradiction and
 independence among versioned diagnostics without creating a qualification engine.
@@ -254,6 +258,11 @@ no composite score, automated classification or policy threshold is produced.
 separate qualification-policy research programme.
 
 ## G3B.3G — Independent evaluation, subject to evidence partitioning
+
+**Readiness.** Scope can be reviewed; no holdout access is ready or authorised.
+Review the bounded diagnostic questions in the F synthesis. Approve evidence
+partition, diagnostic freeze, evaluation questions and acceptance approach,
+and obtain a separate commission before exposure.
 
 **Status.** Retained; D informs scope, not holdout access or policy evaluation.
 

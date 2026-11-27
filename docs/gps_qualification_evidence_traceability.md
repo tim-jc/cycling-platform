@@ -77,3 +77,9 @@ recovery and continuity remain interpretive safeguards for F, not resolved
 boundary findings. The [research plan](gps_qualification_g3b3_research_plan.md#g3b3e--diagnostic-episode-modelling)
 tracks prospective tile-outcome questions separately from deferred episode
 modelling, reconstruction and evaluation.
+
+F records conditional presumption as a methodological choice, not an
+accuracy finding. The [synthesis](reviews/gps-diagnostic-synthesis-g3b3f-001.md)
+traces the proposed diagnostic dispositions to accepted evidence, separates
+assessment completeness from individual findings, and reserves policy utility
+against the structural comparator for later evaluation.

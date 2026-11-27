@@ -70,3 +70,8 @@ D2 distinguishes reinforcement, disambiguation, contradiction, localisation
 and redundancy. Prioritise combinations that change interpretation; related
 metrics can be complementary without being independent. See the
 [D2 comparison](reviews/gps-diagnostic-interactions-g3b3d2-001.md).
+
+For the current candidate core, contextual, investigative and deferred
+dispositions, see the [F synthesis](reviews/gps-diagnostic-synthesis-g3b3f-001.md).
+The earlier deliverables above describe historical research proposals, not a
+commitment to routine calculation; formal episode modelling remains superseded.

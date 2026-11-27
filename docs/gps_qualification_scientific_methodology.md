@@ -284,3 +284,21 @@ disturbance-episode modelling requires a credible prospect of meaningful
 qualification improvement. Negative or inconclusive results may justify
 closing a research direction rather than expanding it. The aim is a defensible,
 practical methodology that can be improved through ongoing validation.
+
+### Conditional presumption of positional credibility
+
+Presume positional observations credible subject to successful completion of
+the required activity-level assessment. Diagnostic assessment seeks sufficient
+grounds to withhold acceptance, not affirmative proof of accuracy for every
+observation. This presumption does not override structural eligibility or
+classification-by-exception safeguards: only a valid, completed assessment
+tied to the source revision and methodology may establish default acceptance.
+Missing or insufficient required evidence cannot confer it.
+
+The owner considers the overwhelming majority of recorded GPS observations
+likely credible. This is a working premise informing policy design, not an
+empirically established accuracy rate. Acceptance is a reasoned decision under
+uncertainty, not proof of absolute positional accuracy. The methodology must
+demonstrate practical value against accepting all structurally valid positions
+without diagnostic assessment. See the
+[candidate synthesis](reviews/gps-diagnostic-synthesis-g3b3f-001.md).

@@ -328,8 +328,9 @@ Near term:
   26 November 2026, as was G3B.3C.2. C.3–C.5 are superseded, not empirically
   completed; their objectives transfer into G3B.3D. D1 comparable evidence
   was owner-accepted and closed on 26 November 2026, as was D2. D3 closed on
-  27 November 2026. E is superseded, not empirically completed; F is next
-  proposed but not commissioned, and G remains unstarted. See the
+  27 November 2026. E is superseded, not empirically completed; F's conceptual
+  design was accepted and closed on 27 November. G is next proposed,
+  uncommissioned and unstarted. See the
   [consolidated plan](gps_qualification_g3b3_research_plan.md) for deferrals
   and reopening criteria. Evidence
   partitioning must preserve independent
@@ -341,6 +342,39 @@ Near term:
   apparently successful outcomes. Apply the
   [proportionality principle](gps_qualification_scientific_methodology.md#proportionality-and-prospective-validation)
   at remaining research gates; no prospective work is authorised here
+* the first canonical lifetime visited tiles product must support risk-led
+  manual review with traceability to qualifying samples and activities.
+  Consider marginal boundary support and unexpected support relative to
+  penetration, cadence and trajectory, not single-activity support alone.
+  Defer ranking design until the actual population exists; prioritisation
+  must not override visitation. Correct through governed qualification and
+  regeneration. See the [F synthesis](reviews/gps-diagnostic-synthesis-g3b3f-001.md)
+  for retrospective review, prospective rides and routine assurance
+* after G and before production qualification implementation, commission a
+  dedicated GPS research closure and repository rationalisation increment.
+  Inventory research-specific scripts, tests, prototypes, generated artefacts
+  and documentation; map dependencies and reproduction requirements; separate
+  reusable Platform capabilities from one-time research tooling. Preserve
+  findings, methodological decisions, limitations, counterexamples, evidence
+  traceability, immutable external packages and the archived tooling needed
+  to reproduce them. Propose justified removal of obsolete extraction scripts,
+  temporary builders and superseded prototypes from the active repository.
+  Present the disposition for owner approval before any deletion. This entry
+  does not authorise inventory, cleanup or deletion.
+* make reliable detection of positional source amendments (including Strava
+  crops), assessment invalidation, reassessment, activity contribution
+  reconciliation and regeneration of affected canonical geographic products
+  downstream implementation and acceptance requirements.
+  Verify additions, removal of a tile when its last qualifying observation
+  disappears or ceases to qualify, and retention where qualifying support
+  remains. Preserve historical evidence against the examined revision; do
+  not assume current refresh paths satisfy these requirements. See the
+  [F synthesis](reviews/gps-diagnostic-synthesis-g3b3f-001.md#source-revisions-and-geographic-reconciliation).
+* in later qualification-policy evaluation, measure how often unscoped
+  material concerns prevent activity-wide default acceptance and assess whether
+  the resulting exclusion of otherwise credible observations is proportionate.
+  Evaluate against the no-diagnostic structural comparator; F sets no
+  operational rule for resolving these concerns.
 * require G3B.3C cumulative-discrepancy research to retain representation
   provenance: Kingston activity `15562928333` demonstrates that Strava can
   supply coordinates and redistribute distance across missing FIT position
