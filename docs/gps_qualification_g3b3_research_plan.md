@@ -2,7 +2,7 @@
 
 Status: owner-approved consolidation; A, B, C.1 and C.2 accepted and closed;
 D1–D3 and F owner-accepted and closed; E superseded;
-G next proposed, uncommissioned and unstarted
+standalone G superseded; diagnostic research concluded; rationalisation next proposed
 
 ## Research governance
 
@@ -121,7 +121,7 @@ C.4 geographic assessment and C.5 incremental diagnostic utility are superseded
 through consolidation into D, not completed empirically. C.1 and C.2 remain
 accepted and closed. D1–D3 were separately commissioned and accepted. E is
 superseded, not empirically completed; F's conceptual design is accepted and
-closed, and G remains unstarted.
+closed. Standalone G was superseded without empirical completion.
 
 | Superseded increment | Outstanding scientific objective | Revised destination |
 |---|---|---|
@@ -257,36 +257,38 @@ no composite score, automated classification or policy threshold is produced.
 **Owner gate.** Owner decides whether evidence is mature enough to design a
 separate qualification-policy research programme.
 
-## G3B.3G — Independent evaluation, subject to evidence partitioning
+## G3B.3G — Standalone independent diagnostic evaluation (superseded)
 
-**Readiness.** Scope can be reviewed; no holdout access is ready or authorised.
-Review the bounded diagnostic questions in the F synthesis. Approve evidence
-partition, diagnostic freeze, evaluation questions and acceptance approach,
-and obtain a separate commission before exposure.
+**Status.** Owner-superseded on 27 November 2026, not empirically completed.
+The [programme closure and exposure audit](reviews/gps-diagnostic-research-programme-closure-001.md)
+found no established independent population suitable for G and no documented
+independent policy reserve. Independent diagnostic transferability has not
+been demonstrated.
 
-**Status.** Retained; D informs scope, not holdout access or policy evaluation.
+**Transferred evaluation.** Later independent qualification-policy evaluation
+must compare against acceptance of all structurally valid positions and
+separately report measurement behaviour/support, diagnostic transferability,
+detection/misses, specificity/misleading adverse interpretations,
+delimitation/attribution where references permit, and undefined,
+uninformative or unavailable evidence. Freeze the complete candidate policy,
+comparator, diagnostic questions and reference review protocol before exposure.
+Prioritise pair chronology/displacement, pair implied movement, exact position
+and timestamp repetition and the existing joint pair interpretation at frozen
+research settings. Exclude bundled contextual and investigative classifiers
+unless separately authorised; research settings are not operational thresholds.
 
-**Objective.** Evaluate frozen diagnostics on evidence not used to develop or
-tune them while preserving enough independent evidence for a later qualification
-policy evaluation.
+**Prerequisite.** Approve a demonstrably independent whole-activity reserve,
+enrolment, partitioning, access and exposure controls, and reference
+requirements before substantive review. Do not split an activity by window,
+revision or representation or re-use exposed evidence as independent
+validation of a refinement. Preserve ordinary recording behaviour as well as
+disturbance contrasts. Diagnostic transfer, qualification benefit and
+geographic outcomes remain separate; negative and inconclusive findings count.
 
-**Prerequisite.** Before any holdout is exposed, approve a durable partitioning
-plan distinguishing diagnostic-development evidence, independent diagnostic-
-evaluation evidence, future qualification-policy development evidence and future
-independent qualification-policy evaluation evidence.
-
-**Deliverables.** Approved evidence partition; frozen algorithm/parameter
-identities; independent diagnostic evaluation report covering detections, misses,
-legitimate flags and missing evidence; contamination register; reserved evidence
-statement for later policy assessment.
-
-**Acceptance criteria.** The existing holdout is not inspected before separate
-authorisation and partition approval; diagnostic evaluation is not represented as
-qualification-policy evaluation; all failures and uncertainty are reported; any
-example used for refinement is marked no longer independent.
-
-**Owner gate.** Owner separately authorises exposure, accepts the diagnostic
-evaluation, and decides whether qualification-policy research may begin.
+**Next proposal.** Repository rationalisation follows diagnostic research
+closure, before production qualification implementation. It requires a
+separate commission and owner-approved disposition before deletion. No
+independent evaluation, evidence acquisition or rationalisation is authorised.
 
 ## Cross-cutting dependencies
 

@@ -203,10 +203,14 @@ operational thresholds; handling of unbounded concerns; and how to evaluate
 qualification benefit against accepting all structurally valid observations.
 Conceptual acceptance does not approve operational qualification policy.
 
-G is next proposed, uncommissioned and unstarted. Its evidence partition,
+At F acceptance, G was next proposed, uncommissioned and unstarted.
+The later [programme closure](gps-diagnostic-research-programme-closure-001.md)
+superseded standalone G and transferred its evaluation objectives. The evidence
+partition,
 diagnostic freeze, evaluation questions and acceptance approach require
 separate owner approval before independent evidence is exposed. E stays
-superseded. After G and before production qualification implementation, the
+superseded. After diagnostic research closure and before production
+qualification implementation, the
 backlog requires separate repository rationalisation to retain justified
 reusable capabilities, tests and documentation while preserving historical
 findings, decisions, counterexamples, limitations, traceability and

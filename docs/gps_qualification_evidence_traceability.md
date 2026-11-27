@@ -83,3 +83,9 @@ accuracy finding. The [synthesis](reviews/gps-diagnostic-synthesis-g3b3f-001.md)
 traces the proposed diagnostic dispositions to accepted evidence, separates
 assessment completeness from individual findings, and reserves policy utility
 against the structural comparator for later evaluation.
+
+The [programme closure and metadata-only audit](reviews/gps-diagnostic-research-programme-closure-001.md)
+records standalone G as superseded, not completed. Independent transferability
+remains unproven. Carry the diagnostic questions into later independent policy
+evaluation, with separate reporting and a demonstrably independent activity
+reserve. Legacy exposure uncertainty is not evidence of independence.

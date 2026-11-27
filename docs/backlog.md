@@ -329,8 +329,9 @@ Near term:
   completed; their objectives transfer into G3B.3D. D1 comparable evidence
   was owner-accepted and closed on 26 November 2026, as was D2. D3 closed on
   27 November 2026. E is superseded, not empirically completed; F's conceptual
-  design was accepted and closed on 27 November. G is next proposed,
-  uncommissioned and unstarted. See the
+  design was accepted and closed on 27 November. Standalone G is superseded,
+  not empirically completed. Diagnostic objectives transfer into later
+  independent qualification-policy evaluation. See the
   [consolidated plan](gps_qualification_g3b3_research_plan.md) for deferrals
   and reopening criteria. Evidence
   partitioning must preserve independent
@@ -350,7 +351,8 @@ Near term:
   must not override visitation. Correct through governed qualification and
   regeneration. See the [F synthesis](reviews/gps-diagnostic-synthesis-g3b3f-001.md)
   for retrospective review, prospective rides and routine assurance
-* after G and before production qualification implementation, commission a
+* following diagnostic research closure (standalone G superseded) and before
+  production qualification implementation, separately commission a
   dedicated GPS research closure and repository rationalisation increment.
   Inventory research-specific scripts, tests, prototypes, generated artefacts
   and documentation; map dependencies and reproduction requirements; separate
@@ -361,6 +363,14 @@ Near term:
   temporary builders and superseded prototypes from the active repository.
   Present the disposition for owner approval before any deletion. This entry
   does not authorise inventory, cleanup or deletion.
+* establish a demonstrably independent whole-activity evaluation reserve
+  before substantive reference review. Predeclare enrolment, partition,
+  exposure/access controls and reference requirements; include ordinary
+  movements and recording behaviour. Freeze the policy, structural
+  comparator, diagnostic questions and reference-review protocol before
+  exposure. See the [programme closure](reviews/gps-diagnostic-research-programme-closure-001.md)
+  for the transferred diagnostic scope. No acquisition or partition change
+  is authorised; further legacy exposure forensics are deferred.
 * make reliable detection of positional source amendments (including Strava
   crops), assessment invalidation, reassessment, activity contribution
   reconciliation and regeneration of affected canonical geographic products
