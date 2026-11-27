@@ -351,9 +351,12 @@ Near term:
   must not override visitation. Correct through governed qualification and
   regeneration. See the [F synthesis](reviews/gps-diagnostic-synthesis-g3b3f-001.md)
   for retrospective review, prospective rides and routine assurance
-* following diagnostic research closure (standalone G superseded) and before
-  production qualification implementation, separately commission a
-  dedicated GPS research closure and repository rationalisation increment.
+* GPS research repository rationalisation (R2) was owner-accepted and closed
+  on 27 November 2026; see the [archive index](reviews/gps-research-tooling-archive-index-001.md).
+  This completes the GPS diagnostic research phase and its housekeeping.
+  Operational qualification-policy design is next proposed, not authorised.
+  Standalone G remains superseded. Before production qualification implementation,
+  retain the archive and its reproduction prerequisites.
   Inventory research-specific scripts, tests, prototypes, generated artefacts
   and documentation; map dependencies and reproduction requirements; separate
   reusable Platform capabilities from one-time research tooling. Preserve
@@ -361,8 +364,8 @@ Near term:
   traceability, immutable external packages and the archived tooling needed
   to reproduce them. Propose justified removal of obsolete extraction scripts,
   temporary builders and superseded prototypes from the active repository.
-  Present the disposition for owner approval before any deletion. This entry
-  does not authorise inventory, cleanup or deletion.
+  The accepted R1 disposition and archival gates bounded R2; further removal
+  still requires owner approval.
 * establish a demonstrably independent whole-activity evaluation reserve
   before substantive reference review. Predeclare enrolment, partition,
   exposure/access controls and reference requirements; include ordinary

@@ -1,5 +1,10 @@
 # GPS track-integrity population calibration
 
+Historical commands and findings are preserved here. The [R2 archive
+index](reviews/gps-research-tooling-archive-index-001.md) identifies active
+profiling and governed extraction workflows and the archived layout to use for
+historical prototype, extraction and analysis commands.
+
 This bounded, read-only calibration extends the single-activity GPS integrity
 POC to a fixed population. It measures observed distributions; it does not set
 corruption, interpolation, Explorer-tile, or country-allocation policy.

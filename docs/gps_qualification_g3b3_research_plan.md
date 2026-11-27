@@ -2,7 +2,7 @@
 
 Status: owner-approved consolidation; A, B, C.1 and C.2 accepted and closed;
 D1–D3 and F owner-accepted and closed; E superseded;
-standalone G superseded; diagnostic research concluded; rationalisation next proposed
+standalone G superseded; diagnostic research and R2 housekeeping closed
 
 ## Research governance
 
@@ -285,10 +285,13 @@ validation of a refinement. Preserve ordinary recording behaviour as well as
 disturbance contrasts. Diagnostic transfer, qualification benefit and
 geographic outcomes remain separate; negative and inconclusive findings count.
 
-**Next proposal.** Repository rationalisation follows diagnostic research
-closure, before production qualification implementation. It requires a
-separate commission and owner-approved disposition before deletion. No
-independent evaluation, evidence acquisition or rationalisation is authorised.
+**Repository rationalisation.** R2 was owner-accepted and closed on 27 November
+2026; see the [archive index](reviews/gps-research-tooling-archive-index-001.md).
+The research phase and its housekeeping are complete. Operational
+qualification-policy design is next proposed, not authorised. Independent
+reservation, evaluation against the accept-all comparator, source-revision
+invalidation and geographic outcome validation remain outstanding.
+Standalone G remains superseded, not empirically completed.
 
 ## Cross-cutting dependencies
 
