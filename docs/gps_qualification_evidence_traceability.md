@@ -65,3 +65,15 @@ D2 preserves original evidence IDs, native support and review associations.
 Ordinary settings, adverse numerics and geographic assessments remain
 distinct. See the [D2 case findings](reviews/gps-diagnostic-interactions-g3b3d2-001.md)
 for both useful contrasts and undetected geographic boundaries.
+
+D3 compared individual and pair-only interpretations against explicitly
+nested context on the same reviewed contrasts. After removing repeated
+shared-input interpretations, descriptive gains remained; new positional
+detection and delimitation were not established. See the
+[D3 comparison and provenance limits](reviews/gps-incremental-positional-utility-g3b3d3-001.md).
+
+The owner superseded E on proportionality grounds. Unknown onset, persistence,
+recovery and continuity remain interpretive safeguards for F, not resolved
+boundary findings. The [research plan](gps_qualification_g3b3_research_plan.md#g3b3e--diagnostic-episode-modelling)
+tracks prospective tile-outcome questions separately from deferred episode
+modelling, reconstruction and evaluation.

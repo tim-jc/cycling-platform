@@ -1,7 +1,8 @@
 # G3B.3 candidate diagnostic research plan
 
 Status: owner-approved consolidation; A, B, C.1 and C.2 accepted and closed;
-D1 and D2 owner-accepted and closed; D3 justified but not commissioned
+D1–D3 owner-accepted and closed; E superseded; F next proposed, not commissioned;
+G unstarted
 
 ## Research governance
 
@@ -118,8 +119,8 @@ inaccuracy or improved delimitation was not established.
 **Owner-approved consolidation — 26 November 2026.** C.3 contextual comparison,
 C.4 geographic assessment and C.5 incremental diagnostic utility are superseded
 through consolidation into D, not completed empirically. C.1 and C.2 remain
-accepted and closed. D1 and D2 were separately commissioned; D3 and E–G are
-retained and unstarted.
+accepted and closed. D1–D3 were separately commissioned and accepted. E is
+superseded, not empirically completed; F and G remain unstarted.
 
 | Superseded increment | Outstanding scientific objective | Revised destination |
 |---|---|---|
@@ -181,9 +182,12 @@ D1 was owner-accepted and closed on 26 November 2026; see the
 [comparable evidence review](reviews/gps-comparable-diagnostic-evidence-g3b3d1-001.md).
 D2 used that evidence for an
 [exception-led comparison](reviews/gps-diagnostic-interactions-g3b3d2-001.md)
-owner-accepted and closed on 26 November 2026. D3 requires separate
-authorisation. Neither increment establishes activity-wide default acceptance
-or sample-level rules.
+owner-accepted and closed on 26 November 2026. D3 was subsequently commissioned;
+its [bounded comparative review](reviews/gps-incremental-positional-utility-g3b3d3-001.md)
+found descriptive gains without demonstrated positional detection or
+delimitation gains. The owner accepted D3 and superseded E on 27 November
+2026. F is next proposed but not commissioned. No increment establishes
+activity-wide default acceptance or sample-level rules.
 
 | Step | Objective and reuse | Open methods | Deliverable and owner decision | Exclusions and criterion to proceed |
 |---|---|---|---|---|
@@ -216,29 +220,24 @@ successful outcomes. This plans validation only and does not authorise it.
 
 ## G3B.3E — Diagnostic episode modelling
 
-**Status.** Retained; detailed scope is informed by D. Before commissioning E,
-require evidence that meaningful detection or delimitation is feasible and a
-credible prospect that formal episode modelling would materially improve
-geographic qualification. Otherwise defer or close the direction at owner review.
+**Status.** Owner-superseded on 27 November 2026 on proportionality grounds,
+not empirically completed. D3 did not establish a sufficiently credible
+prospect that formal episode modelling would improve geographic qualification.
 
-**Objective.** Model overlapping diagnostic episodes without claiming that they
-are positional-disturbance intervals.
+| Outstanding E objective | Disposition |
+|---|---|
+| Interpret onset, persistence, recovery, intermittent or overlapping evidence, and episodes unresolved at activity termination. Keep detection distinct from boundary interpretation. | Retain as safeguards in F: unknown boundaries remain unknown; gaps do not imply continuous disturbance; numerical and geographic boundaries can disagree; no fabricated terminal recovery. Retain the concepts without defining formal episodes. |
+| Understand where a disturbance or uncertain boundary changes geographic qualification, including missed or falsely qualified tiles. | Suitable for prospective validation after implementation: compare planned and executed route, recorded positions and qualified tiles on deliberate exploration rides. Check consequential discrepancies, particularly false positives, and periodically inspect apparently successful outcomes. This does not establish survey-grade positional truth. |
+| Develop an in-memory episode contract and lifecycle for known/unknown starts and ends, gaps, intermittent and overlapping episodes and terminal unresolved states; reconstruct examples and formally evaluate episode boundaries separately from detection. | Defer formal modelling, reconstruction and evaluation. The objectives remain unresolved and the expected benefit does not justify further work on current evidence. |
 
-**Deliverables.** In-memory conceptual/experimental episode contract; examples of
-known and unknown onset, known and unknown termination, missing-evidence
-interruptions, intermittent evidence, overlapping episodes and unresolved
-episodes at activity termination; boundary evaluation separate from detection.
-
-**Acceptance criteria.** Unknown boundaries remain unknown; gaps do not become
-continuous observed disturbance; terminal unresolved episodes remain open rather
-than receiving fabricated termination; accepted episode examples reconstruct;
-diagnostic and geographic boundaries may disagree explicitly.
-
-**Owner gate.** Owner accepts episode semantics before cross-diagnostic synthesis.
+Reopening formal episode research requires a specific evidence-backed
+qualification problem, a proportionate expected benefit and separate owner
+authorisation. F does not depend on a completed episode model.
 
 ## G3B.3F — Cross-diagnostic synthesis
 
-**Status.** Retained; use D's findings rather than repeating its case analysis.
+**Status.** Next proposed substantive increment, not commissioned. Reuse D's
+findings and carry forward E's interpretive safeguards without modelling episodes.
 
 **Objective.** Describe co-occurrence, sequence, lag, contradiction and
 independence among versioned diagnostics without creating a qualification engine.

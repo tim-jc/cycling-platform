@@ -327,8 +327,9 @@ Near term:
   and closed on 22 November 2026; G3B.3C.1 was owner-accepted and closed on
   26 November 2026, as was G3B.3C.2. C.3–C.5 are superseded, not empirically
   completed; their objectives transfer into G3B.3D. D1 comparable evidence
-  was owner-accepted and closed on 26 November 2026, as was D2. D3 is justified
-  but uncommissioned; D3 and E–G remain unstarted. See the
+  was owner-accepted and closed on 26 November 2026, as was D2. D3 closed on
+  27 November 2026. E is superseded, not empirically completed; F is next
+  proposed but not commissioned, and G remains unstarted. See the
   [consolidated plan](gps_qualification_g3b3_research_plan.md) for deferrals
   and reopening criteria. Evidence
   partitioning must preserve independent
